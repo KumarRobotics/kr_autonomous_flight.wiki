@@ -17,7 +17,6 @@ Create a new env file (emu*.sh) in env_files directory that specifies environmen
 * Specify the OS1_HOSTNAME as the IP address of the Ouster
 * Specify the OS1_UDP_DEST as the IP address of the drone Ouster network IP
 * Specify the OS1_LIDAR_MODE as 2048x10 (or desired mode, default 1024x10). Note this will additionally need to be configured on the Ouster device. 
-3. Setup Stereo-IMU:
 
-Create a 
+
 
