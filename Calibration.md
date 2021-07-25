@@ -77,6 +77,7 @@ The following steps make these assumptions:
 2. camera topics are `/emu1/sync/cam0/image_raw` and `/emu1/sync/cam1/image_raw`
 3. aprilgrid.yaml is located at `~/calib_files/aprilgrid.yaml` (inside the docker container). This should be mapped correctly using the runGUI.sh script
 
+
 While inside the docker container, move into the calib_files directory (located at `~/calib_files`), as Kalibr will save the output files into the current directory. If you are not in the calib_files directory, you will have to manually move the output files into this directory, otherwise they will disappear once you exit the docker container:
 
 `cd ~/calib_files`
@@ -94,7 +95,31 @@ The following steps make these assumptions:
 1. calibration bag is located at `~/bags/calibration.bag` (inside the docker container). This should be mapped correctly using the runGUI.sh script if you placed your rosbag in `${HOME}/bags` in your host system.
 2. output yaml from Camera-Camera calibration (either multicam_calibration or kalibr) is located at `~/calib_files/multicam/emu1-latest.yaml`
 3. imu parameters are located in `~/calib_files/kalibr/emu1-imu.yaml'
+
+emu1-imu.yaml:
+```
+#Accelerometers
+accelerometer_noise_density: 1.0e-03   #Noise density (continuous-time)
+accelerometer_random_walk:   1.0e-04   #Bias random walk
+
+#Gyroscopes
+gyroscope_noise_density:     1.0e-04   #Noise density (continuous-time)
+gyroscope_random_walk:       1.0e-05   #Bias random walk
+
+rostopic:                    /emu1/sync/imu/imu      #the IMU ROS topic
+update_rate:                 200.0     #Hz (for discretization of the values above)
+```
 4. aprilgrid.yaml is located at `~/calib_files/aprilgrid.yaml`. This should be mapped correctly using the runGUI.sh script.
+
+If you're using apriltags in the KumarLab, you can use the following aprilgrid.yaml
+```
+target_type: 'aprilgrid' #gridtype
+tagCols: 7               #number of apriltags
+tagRows: 5               #number of apriltags
+tagSize: 0.04            #size of apriltag, edge to edge [m]
+tagSpacing: 0.25         #ratio of space between tags to tagSize
+                         #example: tagSize=2m, spacing=0.5m --> tagSpacing=0.25[-]
+```
 
 While inside the docker container, move into the calib_files directory:
 
