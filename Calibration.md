@@ -1,4 +1,4 @@
-***Use equidistant distortion model! radtan does not work properly with multicam***
+**NOTE: Use equidistant distortion model! radtan does not work properly with multicam**
 
 Calibration uses [multicam_calibration](https://github.com/KumarRobotics/multicam_calibration) and [kalibr](https://github.com/ethz-asl/kalibr).
 
