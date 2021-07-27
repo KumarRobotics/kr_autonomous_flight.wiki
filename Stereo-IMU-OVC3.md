@@ -11,5 +11,5 @@ The OVC3 expects an NTP server on the host side to synchronize its clock with th
    allow 10.0.1.1
    local stratum 8
    ```
-   The `local stratum 8` mimics a trustworthy NTP server, so the OVC accepts the time synchronization even if the NUC is not connected to the internet.
+   The `local stratum 8` is needed so the OVC accepts the time synchronization even if the NUC is not connected to the internet.
 3. Start the service `systemctl start chrony` and enable it to start automatically at boot `systemctl enable chrony`
