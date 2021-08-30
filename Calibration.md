@@ -125,7 +125,7 @@ While inside the docker container, move into the calib_files directory (located 
 
 Calibrate the cameras, specifying the correct calibration bag, camera topics, and april tag configuration. This step will take a while (~10-15 minutes):
 
-`kalibr_calibrate_cameras --bag ~/bags/calibration.bag --topics /emu1/sync/cam0/image_raw /emu1/sync/cam1/image_raw --models pinhole-equi pinhole-equi --target ~/calib_files/aprilgrid.yaml`
+`kalibr_calibrate_cameras --bag cam-cam.bag --topics /ovc/left/image_raw /ovc/right/image_raw --models pinhole-equi pinhole-equi --target aprilgrid.yaml`
 
 # Camera-IMU calibration
 
@@ -168,7 +168,7 @@ While inside the docker container, move into the calib_files directory:
 
 Calibrate the cameras and IMU, specifying the correct calibration bag, camera topics, and april tag configuration:
 
-`kalibr_calibrate_imu_camera --bag ~/bags/calibration.bag --cam ~/calib_files/multicam/emu1-latest.yaml --imu ~/calib_files/kalibr/emu1-imu.yaml --target ~/calib_files/aprilgrid.yaml`
+`kalibr_calibrate_imu_camera --bag cam-imu.bag --cam cam-cam-latest.yaml --imu imu.yaml --target aprilgrid.yaml`
 
 # Convert kalibr yaml format
 
