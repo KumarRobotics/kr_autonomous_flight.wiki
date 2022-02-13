@@ -1,4 +1,5 @@
 ### New Robot
+* [Step-by-step guide](https://github.com/KumarRobotics/autonomy_stack/wiki/New-Robot:-step-by-step-guide)
 * [Overview](https://github.com/KumarRobotics/autonomy_stack/wiki/New-Robot:-Overview)
 * [PicoStation](https://github.com/KumarRobotics/autonomy_stack/wiki/New-Robot:-PicoStation)
 * [Ouster-PTP](https://github.com/KumarRobotics/autonomy_stack/wiki/New-Robot:-Ouster-OS-1)
