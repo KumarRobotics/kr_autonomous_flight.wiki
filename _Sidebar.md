@@ -1,6 +1,7 @@
-### New Robot: Overall
+### New Robot
+## Overall:
 * [Step-by-step guide](https://github.com/KumarRobotics/autonomy_stack/wiki/New-Robot:-Step-by-step-guide)
-### New Robot: Specific Topics (sensors, ground station, calibration)
+## Specific Topics (sensors, ground station, calibration, etc):
 * [Calibration](https://github.com/KumarRobotics/autonomy_stack/wiki/Calibration)
 * [SO3_control_config](https://github.com/KumarRobotics/autonomy_stack/wiki/so3_control_config)
 * [PicoStation](https://github.com/KumarRobotics/autonomy_stack/wiki/New-Robot:-PicoStation)
