@@ -1,6 +1,6 @@
 # Setting up a New Robot
 
-#### This section can help you setup a real robot to run the autonomy stack. It may be possible to adapt the configuration according to the sensors you have available.
+#### This section lists the hardware requirements to help you setup a real robot to run the autonomy stack. It may be possible to adapt the configuration according to the sensors you have available.
 ​
 ## Hardware Requirements
 ​
@@ -33,20 +33,5 @@ In our experiments we use a custom quadrotor frame to optimize flight time and p
 TODO
 ​
 ##### Batery / Power Distribution
-​
-TODO
-​
----------------
-​
-## Software setup
-​
-##### Pixhawk + NUC
-The communicaton between NUC and Pixhawk is done through the TELEM 2 port and an UART -> USB adapter. The PX4 website has good documentation on [how to configure the NUC.](https://docs.px4.io/master/en/companion_computer/pixhawk_companion.html) We also have complimentary material on this process [here.](https://kumar-robotics-github-documentation.readthedocs.io/en/master/references/hardware/computation/pixhawk.html)
-​
-##### ROS/TFs
-​
-TODO
-​
-##### Tuning Controller Gains
 ​
 TODO
