@@ -2,7 +2,7 @@
 1. _Overall:_
 * [Hardware Requirements](https://github.com/KumarRobotics/kr_autonomous_flight/wiki/New-Robot:-Hardware-Requirements)
 2. _Specific topics (sensors, ground station, calibration, etc):_
-* [Pixhawk + Companion Computer](https://github.com/KumarRobotics/kr_autonomous_flight/wiki/PixhawkNUC)
+* [Pixhawk + Companion Computer](https://github.com/KumarRobotics/kr_autonomous_flight/wiki/Pixhawk-with-Companion-Computer)
 * [Stereo-IMU Calibration](https://github.com/KumarRobotics/kr_autonomous_flight/wiki/Calibration)
 * [SO3 Control Config Explanation](https://github.com/KumarRobotics/kr_autonomous_flight/wiki/so3_control_config)
 * [Pico Station](https://github.com/KumarRobotics/kr_autonomous_flight/wiki/New-Robot:-PicoStation)
