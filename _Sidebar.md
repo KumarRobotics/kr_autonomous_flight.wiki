@@ -3,15 +3,13 @@
 * [Building From Source](https://github.com/KumarRobotics/kr_autonomous_flight/wiki/Building-from-Source)
 * [Build Using Docker](https://github.com/KumarRobotics/kr_autonomous_flight/wiki/Build-Using-Docker)
 
-2. _Simulation Experiment:_
+2. _Simulation Experiments:_
 * [Gazebo](https://github.com/KumarRobotics/kr_autonomous_flight/wiki/Gazebo-Simulation-Setup)
 * [Unity (currently only for internal use)](https://github.com/KumarRobotics/kr_autonomous_flight/wiki/Unity-Simulation-Setup-(only-for-internal-use))
 
-3. _Real-world Experiment:_
+3. _Real-world Experiments:_
 * [Get Additional Code](https://github.com/KumarRobotics/kr_autonomous_flight/wiki/New-Robot:-Get-Additional-Code)
 * [Hardware Requirements](https://github.com/KumarRobotics/kr_autonomous_flight/wiki/New-Robot:-Hardware-Requirements)
-
-
 
 4. _Specific Topics (sensors, ground station, calibration, etc):_
 * [Pixhawk + Companion Computer](https://github.com/KumarRobotics/kr_autonomous_flight/wiki/Pixhawk-with-Companion-Computer)
