@@ -42,7 +42,7 @@ catkin build
 ## **A video tutorial**: TODO
 
 
-# **Communication and ROS Master Setup**:
+# **Communication and ROS master setup**:
 
 
 For setting up the communication, [this document](https://github.com/KumarRobotics/kr_autonomous_flight/wiki/New-Robot:-PicoStation) should be helpful.
