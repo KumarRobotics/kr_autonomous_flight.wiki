@@ -1,4 +1,4 @@
-### New Robot
+### kr_autonomous_flight
 1. _Build and Install:_
 * [From Source](https://github.com/KumarRobotics/kr_autonomous_flight/wiki/New-Robot:-From-Source)
 * [Using Docker](https://github.com/KumarRobotics/kr_autonomous_flight/wiki/New-Robot:-Using-Docker)
