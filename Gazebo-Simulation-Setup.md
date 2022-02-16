@@ -1,8 +1,11 @@
 # Gazebo Simulation Setup
 1. Make sure you have Gazebo and ROS (ubuntu 18 + ROS melodic OR ubuntu 20 + ROS noetic) intalled.
 2. **Build the autonomy stack**:
+
     Build from source: https://github.com/KumarRobotics/kr_autonomous_flight/wiki/New-Robot:-From-Source
+
     Using docker: https://github.com/KumarRobotics/kr_autonomous_flight/wiki/New-Robot:-Using-Docker
+
 3. **Run the simulation with autonomy stack**:
 
         ```
