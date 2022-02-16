@@ -12,7 +12,7 @@
   * [Pixhawk + Companion Computer](https://github.com/KumarRobotics/kr_autonomous_flight/wiki/Pixhawk-with-Companion-Computer)
   * [Stereo-IMU Calibration](https://github.com/KumarRobotics/kr_autonomous_flight/wiki/Calibration)
   * [SO3 Control Gains and Parameters](https://github.com/KumarRobotics/kr_autonomous_flight/wiki/Position-controller-gains-and-parameters-(so3_control))
-  * [Pico Station](https://github.com/KumarRobotics/kr_autonomous_flight/wiki/New-Robot:-PicoStation)
+  * [Networking](https://github.com/KumarRobotics/kr_autonomous_flight/wiki/WiFi-Network)
   * [Ouster Network Setup](https://github.com/KumarRobotics/kr_autonomous_flight/wiki/Ouster-Setup)
   * [Ouster PTP](https://github.com/KumarRobotics/kr_autonomous_flight/wiki/New-Robot:-Ouster-OS-1)
   * [Jetson NX Setup](https://github.com/KumarRobotics/kr_autonomous_flight/wiki/Jetson-NX-Setup)
