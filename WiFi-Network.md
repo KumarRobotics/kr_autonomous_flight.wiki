@@ -1,6 +1,6 @@
-The network topology from the Robot NUC to Groundstation laptop is:
+We use the following network architecture:
 
-`Robot NUC Wifi AP <- 1 -> Groundstation Bullet <- 2 -> Groundstation Laptop`
+`Robot Wifi AP <- 1 -> Groundstation Bullet <- 2 -> Groundstation Laptop`
 
 ### Robot wifi AP
 
