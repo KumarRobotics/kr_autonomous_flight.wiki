@@ -91,7 +91,7 @@ If you are a developer who will make changes to this code stack, building from s
         ```
         roslaunch dcist_utils full_sim_onboard.launch (TODO!)
         ```
-## Use with Docker
+### Use with Docker
 
 1. Visit [arl-unity-ros](https://gitlab.sitcore.net/arl/robotics-simulation/arl-unity-ros) for pre-built docker images for simulation:
 
