@@ -38,7 +38,7 @@ catkin_ws/src/mrsl_quadrotor/mrsl_quadrotor_launch/launch/spawn.launch
 catkin_ws/src/mrsl_quadrotor/mrsl_quadrotor_launch/launch/gazebo.launch 
 `
 
-**be careful:** only the default robot falcon4_os1_XXX have well-tuned gains, once you change the robot, you need to re-tune controller gains, by changing the following file
+**Be careful:** only the default robot falcon4_os1_XXX have well-tuned gains, once you change the robot, you need to re-tune controller gains, by changing the following file
 `
 catkin_ws/src/kr_autonomous_flight/autonomy_sim/gazebo_sim/gazebo_utils/config/falcon4_os1_so3_gains.yaml
 ` 
