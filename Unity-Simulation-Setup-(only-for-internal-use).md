@@ -1,12 +1,10 @@
 # **NOTE: Currently, this is only for internal use since our Unity-based simulation pipeline has not yet been released.**
 
-# Unity Simulation Setup
-
 One may set up the simulator [building the code from source](https://github.com/KumarRobotics/kr_autonomous_flight/blob/master/README.md#build-from-source) or [using Docker](https://github.com/KumarRobotics/kr_autonomous_flight/blob/master/README.md#use-with-docker) .
 
 If you are a developer who will make changes to this code stack, building from source is recommended. Otherwise, if you are a user who will NOT make changes to this code stack, using Docker is recommended.
 
-## Build from Source
+### Build from Source
 1. **Build the arl-unity-ros simulator**: follow the [build from source instructions](https://gitlab.sitcore.net/arl/robotics-simulation/arl-unity-ros#building-from-source).
 
     For any errors related to rosflight, try the following:
@@ -172,6 +170,6 @@ If you are a developer who will make changes to this code stack, building from s
     * If you see many error messages, go to `dcist-platform-supplemental` folder and open `falcon_lejeune.yml`
     * Go to line 123 and change into `sleep 30` (longer time)
 
-## General troubleshooting:
+### General troubleshooting:
 * If semantic segmentation does not work correctly (giving black colored mask instead of the correct color you specify) in Unity simulator, this is usually because you add multi-shader or multi-material objects to the scene. Try downloading the two files [here](https://drive.google.com/drive/folders/1Rp1OCEIkL-VwSSPR4qVG91J4yWGqYDOD?usp=sharing) and replace the corresponding two files in arl-unity-robotics/Assets/scripts with those two.
 
