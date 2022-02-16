@@ -9,6 +9,8 @@
 
 3. _Real-world Experiments:_
 * [Get Additional Code](https://github.com/KumarRobotics/kr_autonomous_flight/wiki/New-Robot:-Get-Additional-Code)
+* [Install and setup](https://github.com/KumarRobotics/kr_autonomous_flight/wiki/New-Robot:-Install-and-setup)
+
 * [Hardware Requirements](https://github.com/KumarRobotics/kr_autonomous_flight/wiki/New-Robot:-Hardware-Requirements)
 
 4. _Specific Topics (sensors, ground station, calibration, etc):_
