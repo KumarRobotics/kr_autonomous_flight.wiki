@@ -1,17 +1,15 @@
-# Gazebo Simulation Setup
-
-## **Building and installing the autonomy stack**:
+### **Building and installing the autonomy stack**:
 
     Build from source: https://github.com/KumarRobotics/kr_autonomous_flight/wiki/New-Robot:-From-Source
 
     Using docker: https://github.com/KumarRobotics/kr_autonomous_flight/wiki/New-Robot:-Using-Docker
 
-## **Important parameter files you should modify according to your purpose**:
+### **Important parameter files you should modify according to your purpose**:
 `catkin_ws/src/kr_autonomous_flight/autonomy_core/control/control_launch/config/trackers_mp.yaml`
 
 `catkin_ws/src/kr_autonomous_flight/autonomy_core/map_plan/map_plan_launch/config/mapper.yaml`
 
-## **Using our example environment**:
+### **Using our example environment**:
 
 **A video tutorial**: TODO
 
@@ -31,7 +29,7 @@ roslaunch gazebo_utils full_sim.launch
 ```
 
 
-## **Using your own environment**:
+### **Using your own environment**:
 
 `catkin_ws/src/mrsl_quadrotor/mrsl_quadrotor_launch/launch/spawn.launch`
 
