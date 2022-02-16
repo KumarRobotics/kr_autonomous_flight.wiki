@@ -1,4 +1,4 @@
-*** NOTE: Currently, this is only for internal use since our Unity-based simulation pipeline has not yet been released.**
+** NOTE: Currently, this is only for internal use since our Unity-based simulation pipeline has not yet been released.**
 
 # Unity Simulation Setup
 
