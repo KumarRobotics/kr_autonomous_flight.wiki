@@ -1,7 +1,16 @@
 ### New Robot
-1. _Overall:_
+1. _Build and Install:_
+* [From Source](https://github.com/KumarRobotics/kr_autonomous_flight/wiki/New-Robot:-From-Source)
+* [Using Docker](https://github.com/KumarRobotics/kr_autonomous_flight/wiki/New-Robot:-Using-Docker)
+
+2. _Simulation Experiment:_
+
+3. _Real-world Experiment:_
 * [Hardware Requirements](https://github.com/KumarRobotics/kr_autonomous_flight/wiki/New-Robot:-Hardware-Requirements)
-2. _Specific topics (sensors, ground station, calibration, etc):_
+
+
+
+4. _Specific Topics (sensors, ground station, calibration, etc):_
 * [Pixhawk + Companion Computer](https://github.com/KumarRobotics/kr_autonomous_flight/wiki/Pixhawk-with-Companion-Computer)
 * [Stereo-IMU Calibration](https://github.com/KumarRobotics/kr_autonomous_flight/wiki/Calibration)
 * [SO3 Control Config Explanation](https://github.com/KumarRobotics/kr_autonomous_flight/wiki/so3_control_config)
