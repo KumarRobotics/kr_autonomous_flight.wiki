@@ -33,6 +33,16 @@ roslaunch gazebo_utils full_sim.launch
 ```
 
 
+Click motors on after the robot get commands (i.e., when the commands in rqt GUI window become non-zero).
+Wait for several seconds, click “take off” in rqt GUI, and you should see the UAV take off.
+
+(Troubleshooting) If the robot does not take off. You don't have to relaunch. Instead, you can try clicking the rqt GUI again in the following order:
+```
+motors off -> motors on -> take off
+```
+If the robot still does not take off, kill the ROS master and relaunch.
+
+
 ## **Using your own environment**:
 
 **Specify your environment**:
