@@ -1,6 +1,6 @@
 # Gazebo Simulation Setup
 
-Note that we develop and test our code primarily in the Unity simulation, which provides photo-realistic sensor data for our perception algorithms (stereo VIO, semantic SLAM, etc.).
+Note that the code stack is developed and tested primarily in our customized Unity-based simulator, which provides photo-realistic sensor data for our perception algorithms (stereo VIO, semantic SLAM, etc.). However, we also provide support for the Gazebo simulator, where the perception-related modules are simplified (using ground-truth pose, and point clouds for obstacle avoidance), so that the general public can use it without too much effort.
 
 ## **Building and installing the autonomy stack**:
 
