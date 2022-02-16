@@ -4,7 +4,7 @@ We use the following network architecture:
 
 ### Robot wifi AP
 
-We use WiFi in AP mode in the robot. This makes the connection better from the robot point of view. By using the robot in AP mode, the wifi connection is always available (it doesn't drop if the robot goes out of range). This is important for ROS stability.
+We use WiFi in AP mode in the robot. This makes the connection more stable from the robot point of view. By using the robot in AP mode, the wifi connection is always available (it doesn't drop if the robot goes out of range). This is important for ROS stability.
 
 The configuration can be made using NetworkManager GUI or TUI.
 
