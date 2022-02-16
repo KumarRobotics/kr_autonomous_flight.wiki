@@ -39,8 +39,6 @@ catkin build
 
 
 
-## **A video tutorial**: TODO
-
 
 # **Communication and ROS master setup**:
 
