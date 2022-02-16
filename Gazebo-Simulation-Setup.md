@@ -27,4 +27,4 @@ You can also make further changes to use different robots, refer to the followin
 ``` 
 YOUR_WORKSPACE_DIRECTORY/src/kr_autonomous_flight/autonomy_sim/gazebo_sim/gazebo_utils/launch/simulation.launch 
 YOUR_WORKSPACE_DIRECTORY/src/mrsl_quadrotor/mrsl_quadrotor_launch/launch/spawn.launch 
-YOUR_WORKSPACE_DIRECTORY/src/mrsl_quadrotor/mrsl_quadrotor_launch/launch/spawn.launch 
+YOUR_WORKSPACE_DIRECTORY/src/mrsl_quadrotor/mrsl_quadrotor_launch/launch/gazebo.launch 
