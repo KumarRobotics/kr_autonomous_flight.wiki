@@ -13,7 +13,6 @@ The output you see from `show` should look something like `[eth name] ... state 
 
 ```
 sudo ip addr add 10.5.5.1/24 dev [eth name]
-
 ```
 
 Now, lets setup the connection. At this point you may now plug in and power on your sensor. 
