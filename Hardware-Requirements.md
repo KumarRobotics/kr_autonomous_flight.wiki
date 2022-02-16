@@ -1,4 +1,4 @@
-#### This section lists the hardware requirements to help you setup a real robot to run the autonomy stack. It may be possible to adapt the configuration according to the sensors you have available.
+ This section lists the hardware requirements to help you setup a real robot to run the autonomy stack. It may be possible to adapt the configuration according to the sensors you have available.
 ​
 ### Hardware Requirements
 ​
