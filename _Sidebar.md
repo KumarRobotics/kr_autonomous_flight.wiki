@@ -15,7 +15,6 @@
   * [Networking](https://github.com/KumarRobotics/kr_autonomous_flight/wiki/WiFi-Network)
   * [Ouster Network Setup](https://github.com/KumarRobotics/kr_autonomous_flight/wiki/Ouster-Setup)
   * [Ouster PTP](https://github.com/KumarRobotics/kr_autonomous_flight/wiki/New-Robot:-Ouster-OS-1)
-  * [Stereo IMU Spinnaker (deprecated, replaced by OVC3)](https://github.com/KumarRobotics/kr_autonomous_flight/wiki/New-Robot:-Stereo-IMU)
 * [Install and setup](https://github.com/KumarRobotics/kr_autonomous_flight/wiki/New-Robot:-Install-and-setup)
 
 * [Preflight check](https://github.com/KumarRobotics/kr_autonomous_flight/wiki/New-Robot:-Preflight-check)
