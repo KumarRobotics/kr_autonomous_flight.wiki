@@ -1,5 +1,7 @@
 # Gazebo Simulation Setup
 
+Note that we develop and test our code primarily in the Unity simulation, which provides photo-realistic sensor data for our perception algorithms (stereo VIO, semantic SLAM, etc.).
+
 ## **Building and installing the autonomy stack**:
 
 [Build from source](https://github.com/KumarRobotics/kr_autonomous_flight/wiki/Building-from-Source)
