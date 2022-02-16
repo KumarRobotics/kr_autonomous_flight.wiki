@@ -1,19 +1,17 @@
-# Gazebo Simulation Setup
+**Word of caution**: note that the code stack is developed and tested primarily in our customized Unity-based simulator, which provides photo-realistic sensor data for our perception algorithms (stereo VIO, semantic SLAM, etc.). We also provide support for the Gazebo simulator, where the perception-related modules are simplified (using ground-truth pose, and point clouds for obstacle avoidance), so that the general public can test our stack without much effort:
 
-Note that the code stack is developed and tested primarily in our customized Unity-based simulator, which provides photo-realistic sensor data for our perception algorithms (stereo VIO, semantic SLAM, etc.). However, we also provide support for the Gazebo simulator, where the perception-related modules are simplified (using ground-truth pose, and point clouds for obstacle avoidance), so that the general public can use it without too much effort.
-
-## **Building and installing the autonomy stack**:
+### **Building and installing the autonomy stack**:
 
 [Build from source](https://github.com/KumarRobotics/kr_autonomous_flight/wiki/Building-from-Source)
 
 [Using docker](https://github.com/KumarRobotics/kr_autonomous_flight/wiki/Build-Using-Docker)
 
-## **Important parameter files you should modify according to your purpose**:
+### **Important parameter files you should modify according to your purpose**:
 `catkin_ws/src/kr_autonomous_flight/autonomy_core/control/control_launch/config/trackers_mp.yaml`
 
 `catkin_ws/src/kr_autonomous_flight/autonomy_core/map_plan/map_plan_launch/config/mapper.yaml`
 
-## **Using our example environment**:
+### **Using our example environment**:
 
 **A video tutorial**: TODO
 
@@ -43,7 +41,7 @@ motors off -> motors on -> take off
 If the robot still does not take off, kill the ROS master and relaunch.
 
 
-## **Using your own environment**:
+### **Using your own environment**:
 
 **Specify your environment**:
 
