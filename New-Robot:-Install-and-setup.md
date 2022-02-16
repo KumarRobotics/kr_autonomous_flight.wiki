@@ -62,4 +62,6 @@ On the ground station side, execute the following command:
 roslaunch client_launch client.launch
 ```
 
-Then, click the commands and send waypoints using the client GUI, similar to the example shown in [Gazebo instructions](https://github.com/KumarRobotics/kr_autonomous_flight/wiki/Gazebo-Simulation-Setup)
+Then, click the commands and send waypoints using the client GUI, similar to the example shown in [Gazebo instructions](https://github.com/KumarRobotics/kr_autonomous_flight/wiki/Gazebo-Simulation-Setup).
+
+If the robot does not behave as expected (take off, go to waypoints, etc.), it might be because of the packet loss in communication, and you should try clicking again on the GUI.
