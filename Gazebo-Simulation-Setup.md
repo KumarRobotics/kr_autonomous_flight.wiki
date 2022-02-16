@@ -17,14 +17,21 @@
 
 YOUR_WORKSPACE_DIRECTORY/src/mrsl_quadrotor/mrsl_quadrotor_launch/launch/spawn.launch 
 
-Change 
+Change the value of "world_name" here
 ```
 <arg name="world_name" value="$(find mrsl_quadrotor_description)/worlds/$(arg world).world"/>
 ```
-To point to the Gazebo world file of your own.
+to point to the Gazebo world file of your own, i.e.,
+```
+<arg name="world_name" value="PATH_TO_YOUR_WORLD_FILE/YOUR_FILE_NAME.world"/>
+```
 
-You can also make further changes to use different robots, refer to the following files for details
+You can also make further changes to use different robots or customize more, 
 ``` 
-YOUR_WORKSPACE_DIRECTORY/src/kr_autonomous_flight/autonomy_sim/gazebo_sim/gazebo_utils/launch/simulation.launch 
-YOUR_WORKSPACE_DIRECTORY/src/mrsl_quadrotor/mrsl_quadrotor_launch/launch/spawn.launch 
-YOUR_WORKSPACE_DIRECTORY/src/mrsl_quadrotor/mrsl_quadrotor_launch/launch/gazebo.launch 
+cd YOUR_WORKSPACE_DIRECTORY
+```
+and refer to the following files for details:
+```
+src/kr_autonomous_flight/autonomy_sim/gazebo_sim/gazebo_utils/launch/simulation.launch 
+src/mrsl_quadrotor/mrsl_quadrotor_launch/launch/spawn.launch 
+src/mrsl_quadrotor/mrsl_quadrotor_launch/launch/gazebo.launch 
