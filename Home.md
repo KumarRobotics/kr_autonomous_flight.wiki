@@ -15,7 +15,9 @@ If you use this stack in your work, please cite:
       archivePrefix={arXiv},
       primaryClass={cs.RO}
 }
+```
 
+```
 @article{mohta2018fast,
   title={Fast, autonomous flight in GPS-denied and cluttered environments},
   author={Mohta, Kartik and Watterson, Michael and Mulgaonkar, Yash and Liu, Sikang and Qu, Chao and Makineni, Anurag and Saulnier, Kelsey and Sun, Ke and Zhu, Alex and Delmerico, Jeffrey and others},
