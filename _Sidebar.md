@@ -11,7 +11,7 @@
 * [Hardware Requirements](https://github.com/KumarRobotics/kr_autonomous_flight/wiki/Hardware-Requirements)
   * [Pixhawk + Companion Computer](https://github.com/KumarRobotics/kr_autonomous_flight/wiki/Pixhawk-with-Companion-Computer)
   * [Stereo-IMU Calibration](https://github.com/KumarRobotics/kr_autonomous_flight/wiki/Calibration)
-  * [SO3 Control Config Explanation](https://github.com/KumarRobotics/kr_autonomous_flight/wiki/so3_control_config)
+  * [SO3 Control Gains and Parameters](https://github.com/KumarRobotics/kr_autonomous_flight/wiki/Position-controller-gains-and-parameters-(so3_control))
   * [Pico Station](https://github.com/KumarRobotics/kr_autonomous_flight/wiki/New-Robot:-PicoStation)
   * [Ouster Network Setup](https://github.com/KumarRobotics/kr_autonomous_flight/wiki/Ouster-Setup)
   * [Ouster PTP](https://github.com/KumarRobotics/kr_autonomous_flight/wiki/New-Robot:-Ouster-OS-1)
