@@ -6,7 +6,14 @@
 
     Using docker: https://github.com/KumarRobotics/kr_autonomous_flight/wiki/New-Robot:-Using-Docker
 
-3. **Run the simulation with autonomy stack**:
+3. **Using our example environment**:
+
+        ```
+        source /path_to_your_workspace/devel/setup.bash
+        roslaunch gazebo_utils full_sim.launch
+        ```
+
+4. **Using your own environment**:
 
         ```
         source /path_to_your_workspace/devel/setup.bash
