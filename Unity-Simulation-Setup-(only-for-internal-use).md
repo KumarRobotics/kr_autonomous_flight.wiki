@@ -1,6 +1,6 @@
 # **NOTE: this page is only for internal use since our Unity-based simulation pipeline has not been released yet.**
 
-One may set up the simulator [building the code from source](https://github.com/KumarRobotics/kr_autonomous_flight/blob/master/README.md#build-from-source) or [using Docker](https://github.com/KumarRobotics/kr_autonomous_flight/blob/master/README.md#use-with-docker) .
+One may set up the simulator [building the code from source](https://github.com/KumarRobotics/kr_autonomous_flight/wiki/Building-from-Source) or [using Docker](https://github.com/KumarRobotics/kr_autonomous_flight/wiki/Build-Using-Docker).
 
 If you are a developer who will make changes to this code stack, building from source is recommended. Otherwise, if you are a user who will NOT make changes to this code stack, using Docker is recommended.
 
