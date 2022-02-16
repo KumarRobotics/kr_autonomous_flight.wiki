@@ -7,7 +7,7 @@ This page details:
 3. [Set up PTP](#set-up-ptp) to synchronize OS-1 clock with NUC clock.
 4. [Change the lidar mode](#change-lidar-mode) (2048x10). 
 
-# Set up Static IP
+### Set up Static IP
 
 Follow the instructions described in [Issue: Setting static IP address #114](https://github.com/ouster-lidar/ouster_example/issues/114?fbclid=IwAR3mvPJ5fU5kE4nLtqVtiO1IOD29QcZyAGTA9WAK0fB2s4nCnDeztX28Hv):
 
@@ -21,13 +21,13 @@ Set the Static IP:
 
 `echo '"[STATIC_IP_ADDRESS]/24"' | http -v PUT http://[DHCP_IP_ADDRESS]/api/v1/system/network/ipv4/override`
 
-# Set up Network Connection
+### Set up Network Connection
 
 This step is analogous to the [Setup connections 1 and 3](https://github.com/chenste/autonomy_stack/wiki/New-Robot:-PicoStation##setup-connections-1-and-3) in the New Robot: PicoStation page. 
 
 The Ouster IPv4 address is the static IP specified in the above section [Set up Static IP](#set-up-static-ip). Notice the OS-1 is usually on a different subnet than the Picostation.
 
-# Set up PTP
+### Set up PTP
 
 The high level steps are:
 
@@ -36,7 +36,7 @@ The high level steps are:
 3. Start a daemon (phc2sys) to synchronize linux system time with the clock on the ethernet interface with an offset of 0.
 4. Configure the daemons to start on boot
 
-### Setup steps
+#### Setup steps
 Install the following on the Robot NUC:
 
     sudo apt install linuxptp ethtool
