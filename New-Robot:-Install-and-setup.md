@@ -1,4 +1,4 @@
-# **Setup ground station**: 
+# **Setup the ground station**: 
 On the ground station (a PC you use to send commands, waypoints, etc., to robot), set up the "client" module, you can either:
 
 [Build from source](https://github.com/KumarRobotics/kr_autonomous_flight/wiki/Building-from-Source)
@@ -7,11 +7,11 @@ On the ground station (a PC you use to send commands, waypoints, etc., to robot)
 
 For setting up the communication, [this document](https://github.com/KumarRobotics/kr_autonomous_flight/wiki/New-Robot:-PicoStation) should be helpful.
 
-For setting up the multi ROS master (which is very important if your robot is going to lost communication with the ground station at some point) [this document](https://github.com/KumarRobotics/kr_autonomous_flight/wiki/New-Robot:-PicoStation) should be helpful.
+For setting up the multi ROS master (which is **very important** if your robot is going to lost communication with the ground station at some point) [this document](https://github.com/KumarRobotics/kr_autonomous_flight/wiki/New-Robot:-PicoStation) should be helpful.
 
 
 
-# **Setup robot**
+# **Setup the robot:**
 ## **Building and installing the autonomy stack**:
 
 [Build from source](https://github.com/KumarRobotics/kr_autonomous_flight/wiki/Building-from-Source)
