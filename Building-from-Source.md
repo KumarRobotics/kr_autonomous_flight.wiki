@@ -1,5 +1,7 @@
 ### Requirements
-You will need [ROS Noetic](http://wiki.ros.org/noetic) to build the code. Additionally, you will need to install the following dependencies:
+The code has been tested with the following setup: [ROS Noetic](http://wiki.ros.org/noetic) + Ubuntu 20.04 + gcc 9.3. 
+
+Additionally, you will need to install the following dependencies:
 ```
 sudo apt install  python3-catkin-tools python3-rosdep python3-rosinstall python3-vcstool ros-noetic-tf2-sensor-msgs ros-noetic-twist-mux \
    ros-noetic-vision-msgs python3-yaml python3-pycryptodome python3-gnupg libsuitesparse-dev libv4l-dev libceres-dev \
