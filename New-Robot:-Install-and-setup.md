@@ -1,5 +1,15 @@
 # **Setup ground station**: 
-TODO
+On the ground station (a PC you use to send commands, waypoints, etc., to robot), set up the "client" module, you can either:
+
+[Build from source](https://github.com/KumarRobotics/kr_autonomous_flight/wiki/Building-from-Source)
+
+[Using docker](https://github.com/KumarRobotics/kr_autonomous_flight/wiki/Build-Using-Docker)
+
+For setting up the communication, this should be helful: 
+
+https://github.com/KumarRobotics/kr_autonomous_flight/wiki/New-Robot:-PicoStation
+
+
 
 # **Setup robot**
 ## **Building and installing the autonomy stack**:
