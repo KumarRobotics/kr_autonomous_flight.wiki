@@ -42,8 +42,9 @@ catkin build
 
 # **Communication and ROS master setup**:
 
+Set up the robot as the ROS master, this is **very important** if your robot is going to lost communication with the ground station at some point. 
 
-For setting up the communication, [this document](https://github.com/KumarRobotics/kr_autonomous_flight/wiki/New-Robot:-PicoStation) should be helpful.
+Set up the communication without a PicoStation: the robot's wifi card needs to be configured as an access point (sending out a hotspot), and connect your ground station to that network. If you do it the other way around, once the communication is lost, the ROS master will be killed.
 
-Setting up the robot as the ROS master (which is **very important** if your robot is going to lost communication with the ground station at some point) [this document](https://github.com/KumarRobotics/kr_autonomous_flight/wiki/New-Robot:-PicoStation) should be helpful.
+Set up the communication using a PicoStation: [this document](https://github.com/KumarRobotics/kr_autonomous_flight/wiki/New-Robot:-PicoStation) should be helpful.
 
