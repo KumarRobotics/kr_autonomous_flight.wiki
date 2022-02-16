@@ -8,10 +8,11 @@
 * [Unity (currently only for internal use)](https://github.com/KumarRobotics/kr_autonomous_flight/wiki/Unity-Simulation-Setup-(only-for-internal-use))
 
 3. _Real-world Experiments:_
+* [Hardware Requirements](https://github.com/KumarRobotics/kr_autonomous_flight/wiki/Hardware-Requirements)
 * [Get Additional Code](https://github.com/KumarRobotics/kr_autonomous_flight/wiki/New-Robot:-Get-Additional-Code)
 * [Install and setup](https://github.com/KumarRobotics/kr_autonomous_flight/wiki/New-Robot:-Install-and-setup)
 
-* [Hardware Requirements](https://github.com/KumarRobotics/kr_autonomous_flight/wiki/Hardware-Requirements)
+
 
 4. _Specific Topics (sensors, ground station, calibration, etc):_
 * [Pixhawk + Companion Computer](https://github.com/KumarRobotics/kr_autonomous_flight/wiki/Pixhawk-with-Companion-Computer)
