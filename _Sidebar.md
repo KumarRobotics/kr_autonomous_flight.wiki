@@ -11,7 +11,7 @@
 * [Get Additional Code](https://github.com/KumarRobotics/kr_autonomous_flight/wiki/New-Robot:-Get-Additional-Code)
 * [Install and setup](https://github.com/KumarRobotics/kr_autonomous_flight/wiki/New-Robot:-Install-and-setup)
 
-* [Hardware Requirements](https://github.com/KumarRobotics/kr_autonomous_flight/wiki/New-Robot:-Hardware-Requirements)
+* [Hardware Requirements](https://github.com/KumarRobotics/kr_autonomous_flight/wiki/Hardware-Requirements)
 
 4. _Specific Topics (sensors, ground station, calibration, etc):_
 * [Pixhawk + Companion Computer](https://github.com/KumarRobotics/kr_autonomous_flight/wiki/Pixhawk-with-Companion-Computer)
