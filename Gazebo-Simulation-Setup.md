@@ -1,15 +1,17 @@
-### **Building and installing the autonomy stack**:
+# Gazebo Simulation Setup
+
+## **Building and installing the autonomy stack**:
 
     Build from source: https://github.com/KumarRobotics/kr_autonomous_flight/wiki/New-Robot:-From-Source
 
     Using docker: https://github.com/KumarRobotics/kr_autonomous_flight/wiki/New-Robot:-Using-Docker
 
-### **Important parameter files you should modify according to your purpose**:
+## **Important parameter files you should modify according to your purpose**:
 `catkin_ws/src/kr_autonomous_flight/autonomy_core/control/control_launch/config/trackers_mp.yaml`
 
 `catkin_ws/src/kr_autonomous_flight/autonomy_core/map_plan/map_plan_launch/config/mapper.yaml`
 
-### **Using our example environment**:
+## **Using our example environment**:
 
 **A video tutorial**: TODO
 
@@ -22,14 +24,16 @@ Open this file `catkin_ws/src/kr_autonomous_flight/autonomy_sim/gazebo_sim/gazeb
 <arg name="z" default="1.0"/>     
 ```
 
-Finally, execute the following command:
+**Finally, execute the following command**:
 ```
 source catkin_ws/devel/setup.bash
 roslaunch gazebo_utils full_sim.launch
 ```
 
 
-### **Using your own environment**:
+## **Using your own environment**:
+
+**Specify your environment**:
 
 `catkin_ws/src/mrsl_quadrotor/mrsl_quadrotor_launch/launch/spawn.launch`
 
@@ -41,6 +45,8 @@ to point to the Gazebo world file of your own, i.e.,
 ```
 <arg name="world_name" value="PATH_TO_YOUR_WORLD_FILE/YOUR_FILE_NAME.world"/>
 ```
+
+**Further customization**:
 
 You can also make further changes, e.g. use different robots, refer to the following files for details:
 `
