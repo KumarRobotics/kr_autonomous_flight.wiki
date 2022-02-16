@@ -1,47 +1,27 @@
-Calibration uses [multicam_calibration](https://github.com/KumarRobotics/multicam_calibration) and [kalibr](https://github.com/ethz-asl/kalibr).
+Calibration requires [multicam_calibration](https://github.com/KumarRobotics/multicam_calibration) and [kalibr](https://github.com/ethz-asl/kalibr). Please refer to these repos to get the required tools for calibration.
 
-Before executing these steps, you should collect 2 rosbags with stereo camera and imu data. The first bag is for camera-camera calibration and consists of a static robot and moving calibration board. The second bag is for camera-imu calibration and consists of a static calibration board and moving robot. To see the motions, you can watch this [video](https://www.youtube.com/watch?v=puNXsnrYWTY).
+Before executing these steps, you should collect 2 bags with stereo camera and imu data. 
+ - The first bag is for camera-camera calibration and consists of a static robot and moving calibration board. 
+ - The second bag is for camera-imu calibration and consists of a static calibration board and moving robot. To see the motions, you can watch this [video](https://www.youtube.com/watch?v=puNXsnrYWTY).
 
-We recommend using rosbags because kalibr requires rosbags. multicam_calibration can use both a live stream or with a rosbag, but we also recommend using a rosbag.
+We recommend using rosbags because `kalibr` requires rosbags. `multicam_calibration` can use both a live stream or with a rosbag but we also recommend using a rosbag.
 
-# Overview
+### Overview
 
-Calibration consists of three steps:
-1. [Calibrate the stereo cameras](#camera-camera-calibration) to each other using either multicam_calibration or kalibr
-2. [Calibrate the cameras with IMU](#camera-imu-calibration) using kalibr
-3. [Convert](#convert-kalibr-yaml-format) the output kalibr yaml into the proper yaml format required by S-MSCKF
+The initial calibration process (when you assemble your quad) consists of three steps:
+1. [Calibrate the stereo cameras](#camera-camera-calibration) to each other using either `multicam_calibration` or `kalibr`.
+2. [Calibrate the cameras with IMU](#camera-imu-calibration) using `kalib`.
+3. [Convert](#convert-kalibr-yaml-format) the output `kalibr` yaml into the proper yaml format required by S-MSCKF
 
-You may want to recalibrate the stereo cameras, but not the stereo-imu:
-1. [Calibrate the stereo cameras](#camera-camera-calibration) to each other using multicam_calibration
-2. [Update](#update-kalibr-yaml-with-new-multicam-calibration) the current kalibr yaml using the output multicam_calibration yaml
+Before each flight, we recommend to perform a stereo camera calibration, but not an IMU calibration:
+1. [Calibrate the stereo cameras](#camera-camera-calibration) to each other using `multicam_calibration`
+2. [Update](#update-kalibr-yaml-with-new-multicam-calibration) the current `kalibr` yaml using the output `multicam_calibration` yaml
 
-## Docker
-All of the necessary packages and dependencies are located in a docker image
+### Stereo Camera Calibration
 
-`kumarrobotics/autonomy:calibration`
-
-You can either download this docker image:
-
-`docker pull kumarrobotics/autonomy:calibration`
-
-Or you can build it. Assuming the autonomy_stack repo is located in $HOME/autonomy_stack:
-
-    cd $HOME/autonomy_stack/calibration/docker
-    ./build.sh
-
-Run the docker image using the runGUI.sh script in the calibration folder. This script will launch a docker container with GUI support (may need to modify if your computer has no GPU). In addition, it will mount as a volume to the container:
-1. ${PWD}/calib_files: contains the calibration files
-2. ${HOME}/bags: contains the 2 rosbags for both the stereo-cam calibration, and the cam-imu calibration
-
-Assuming the autonomy_stack repo is located in $HOME/autonomy_stack:
-    cd $HOME/autonomy_stack/calibration/docker
-    ./runGUI.sh
-
-You will now be inside the docker container, which is where you will run all the following commands.
-
-## Camera-Camera calibration
-
-There are two methods. If you have an initial guess of the camera parameters, you should use multicam_calibration. If you do not have an initial guess of the camera parameters, you should use Kalibr.
+There are two methods for stereo camera calibration:
+ - If you have an initial guess of the camera parameters, you should use `multicam_calibration`. 
+ - If you do not have an initial guess of the camera parameters, you should use `kalibr`.
 
 Initial guess for OVC3b
 ```
@@ -82,60 +62,46 @@ cam1:
   rostopic: /ovc/right/image_raw
 ```
 
-### Multicam Calibration
+#### Multicam Calibration
 
 The below commands mirror the instructions located in [multicam_calibration](https://github.com/KumarRobotics/multicam_calibration), with slight modifications to automatically map the correct directories.
 
-Note:
-
-(1) multicam_calibration is using opencv3, if there are any packages that are using another version of opencv, there might be a conflict, please force their usage of opencv3 if possible.
-
-(2) put individual pkgs in the apriltag repo into the src folder of the workspace before building.
-
-Launch the calibration.launch file:
-
+1. Launch the calibration.launch file:
 `roslaunch calibration_launch calibration.launch`
 
-In a separate terminal, play the calibration bag:
-
+2. In a separate terminal, play the calibration bag:
 `rosbag play calibration.bag`
 
-When you have enough frames collected, start the calibration:
-
+3. When you have enough frames collected, start the calibration:=
 `rosservice call /multicam_calibration/calibration`
 
-The calibration output will autonmatically be saved in the `calib_files/multicam` directory (on the native system).
+The calibration output will automatically be saved in the `calib_files/multicam` directory.
 
-Note that multicam_calibration requires an initial guess of the camera calibration. If this initial guess is not available, you can instead use Kalibr.
+Note that `multicam_calibration` requires an initial guess of the camera calibration. If this initial guess is not available, you can instead use `Kalibr`.
 
-### Kalibr camera-camera
+#### Kalibr Calibration
 
 The following steps make these assumptions:
 
-1. calibration bag is located at `~/bags/calibration.bag` (inside the docker container). This should be mapped correctly using the runGUI.sh script if you placed your rosbag in `$HOME/bags` directory in your host system
-2. camera topics are `/emu1/sync/cam0/image_raw` and `/emu1/sync/cam1/image_raw`
-3. aprilgrid.yaml is located at `~/calib_files/aprilgrid.yaml` (inside the docker container). This should be mapped correctly using the runGUI.sh script
-
-
-While inside the docker container, move into the calib_files directory (located at `~/calib_files`), as Kalibr will save the output files into the current directory. If you are not in the calib_files directory, you will have to manually move the output files into this directory, otherwise they will disappear once you exit the docker container:
-
-`cd ~/calib_files`
+- calibration bag is located at `~/bags/calibration.bag`. 
+- camera topics are `/ovc/left/image_raw` and `/ovc/right/image_raw`
+- `aprilgrid.yaml` is located at `~/calib_files/aprilgrid.yaml`.
 
 Calibrate the cameras, specifying the correct calibration bag, camera topics, and april tag configuration. This step will take a while (~10-15 minutes):
 
-`kalibr_calibrate_cameras --bag cam-cam.bag --topics /ovc/left/image_raw /ovc/right/image_raw --models pinhole-equi pinhole-equi --target aprilgrid.yaml`
+`kalibr_calibrate_cameras --bag ~/bags/calibration.bag --topics /ovc/left/image_raw /ovc/right/image_raw --models pinhole-equi pinhole-equi --target ~/calib_files/aprilgrid.yaml`
 
-# Camera-IMU calibration
+### Camera-IMU calibration
 
 You will use Kalibr to perform the camera-imu calibration.
 
 The following steps make these assumptions:
 
-1. calibration bag is located at `~/bags/calibration.bag` (inside the docker container). This should be mapped correctly using the runGUI.sh script if you placed your rosbag in `${HOME}/bags` in your host system.
-2. output yaml from Camera-Camera calibration (either multicam_calibration or kalibr) is located at `~/calib_files/multicam/emu1-latest.yaml`
-3. imu parameters are located in `~/calib_files/kalibr/emu1-imu.yaml'
+1. calibration bag is located at `~/bags/calibration.bag`.
+2. The output yaml from Camera-Camera calibration (either `multicam_calibration` or `kalibr`) is located at `~/calib_files/cam-cam.yaml`
+3. Imu parameters are located in `~/calib_files/emu1-imu.yaml'
 
-emu1-imu.yaml:
+`emu1-imu.yaml` for the Vectornav VN100-T:
 ```
 #Accelerometers
 accelerometer_noise_density: 1.0e-03   #Noise density (continuous-time)
@@ -148,9 +114,9 @@ gyroscope_random_walk:       1.0e-05   #Bias random walk
 rostopic:                    /emu1/sync/imu/imu      #the IMU ROS topic
 update_rate:                 200.0     #Hz (for discretization of the values above)
 ```
-4. aprilgrid.yaml is located at `~/calib_files/aprilgrid.yaml`. This should be mapped correctly using the runGUI.sh script.
+4. aprilgrid.yaml is located at `~/calib_files/aprilgrid.yaml`. 
 
-If you're using apriltags in the KumarLab, you can use the following aprilgrid.yaml
+At KumarLab we use the following `aprilgrid.yaml`
 ```
 target_type: 'aprilgrid' #gridtype
 tagCols: 7               #number of apriltags
@@ -160,13 +126,9 @@ tagSpacing: 0.25         #ratio of space between tags to tagSize
                          #example: tagSize=2m, spacing=0.5m --> tagSpacing=0.25[-]
 ```
 
-While inside the docker container, move into the calib_files directory:
-
-`cd ~/calib_files`
-
 Calibrate the cameras and IMU, specifying the correct calibration bag, camera topics, and april tag configuration:
 
-`kalibr_calibrate_imu_camera --bag cam-imu.bag --cam cam-cam-latest.yaml --imu imu.yaml --target aprilgrid.yaml`
+`kalibr_calibrate_imu_camera --bag ~/bags/calibration.bag --cam ~/calib_files/cam-cam.yaml --imu ~/calib_files/emu1-latest.yaml --target aprilgrid.yaml`
 
 ### Convert kalibr yaml format
 
@@ -176,22 +138,18 @@ Move into the calib_files directory insider docker:
 
 Run the `convert_kalibr` script. We assume `kalibr.yaml` is the kalibr output yaml, and `output.yaml` is where you want to save the converted yaml format.
 
-```
-./convert_kalibr -k kalibr.yaml -o output.yaml
-```
+`./convert_kalibr -k kalibr.yaml -o output.yaml`
 
-### Update kalibr yaml with new multicam calibration
+# Update kalibr yaml with new multicam calibration
 
-You typically will have to update the camera-camera calibration more frequently than the camera-imu calibration using `multicam-calibration`.
+You typically will have to update the camera-camera calibration more frequently than the camera-imu calibration using multicam-calibration.
 
-Using the output file from the multicam_calibration step, you will then eed to update the kalibr file to be used by S-MSCKF.
+Using the output file from the multicam_calibration step, you will then need to update the kalibr file to be used by S-MSCKF.
 
 Move into the calib_files directory insider docker:
 
 `cd ~/calib_files`
 
-Run the `update_kalibr` script. We assume `kalibr.yaml` is the original kalibr output yaml, and `multicam.yaml` is recent multicam calibration yaml, and output.yaml is where you want to save the updated yaml format.
+Run the `update_kalibr` script. We assume kalibr.yaml is the original kalibr output yaml, and multicam.yaml is recent multicam calibration yaml, and output.yaml is where you want to save the updated yaml format.
 
-```
-./update_kalibr -k kalibr.yaml -m multicam.yaml -o output.yaml
-```
+`./update_kalibr -k kalibr.yaml -m multicam.yaml -o output.yaml`
