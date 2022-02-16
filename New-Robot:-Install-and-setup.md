@@ -5,11 +5,6 @@ On the ground station (a PC you use to send commands, waypoints, etc., to robot)
 
 [Using docker](https://github.com/KumarRobotics/kr_autonomous_flight/wiki/Build-Using-Docker)
 
-For setting up the communication, [this document](https://github.com/KumarRobotics/kr_autonomous_flight/wiki/New-Robot:-PicoStation) should be helpful.
-
-For setting up the multi ROS master (which is **very important** if your robot is going to lost communication with the ground station at some point) [this document](https://github.com/KumarRobotics/kr_autonomous_flight/wiki/New-Robot:-PicoStation) should be helpful.
-
-
 
 # **Setup the robot:**
 ## **Building and installing the autonomy stack**:
@@ -45,3 +40,12 @@ catkin build
 
 
 ## **A video tutorial**: TODO
+
+
+# **Communication and ROS Master Setup**:
+
+
+For setting up the communication, [this document](https://github.com/KumarRobotics/kr_autonomous_flight/wiki/New-Robot:-PicoStation) should be helpful.
+
+Setting up the robot as the ROS master (which is **very important** if your robot is going to lost communication with the ground station at some point) [this document](https://github.com/KumarRobotics/kr_autonomous_flight/wiki/New-Robot:-PicoStation) should be helpful.
+
