@@ -1,4 +1,10 @@
-Alex's motor propeller characterization parameters for 13 inch props:
+
+Our position controller requires two parameters to be configured: 
+ - Thrust/rpm and rpm/throttle parameters
+ - PID Gains
+
+### Quadcopter Parameters
+TODO: Alex how to find these?
 ```
 <arg name="thrust_vs_rpm_coeff_a" default="4.424e-7"/>
 <arg name="thrust_vs_rpm_coeff_b" default="-2.846e-4"/>
@@ -7,8 +13,7 @@ Alex's motor propeller characterization parameters for 13 inch props:
 <arg name="rpm_vs_throttle_coeff_a" default="5548"/>
 <arg name="rpm_vs_throttle_coeff_b" default="457.2"/>
 ```
-
-Explanation for so3_control_gains.yaml:
+### PID Control Gains
 ```
 gains:
   pos: {x: 7.4, y: 7.4, z: 10.4} # position gains
