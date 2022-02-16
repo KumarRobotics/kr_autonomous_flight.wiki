@@ -113,14 +113,6 @@ Check the OS-1 time using netcat:
 
 The two times should match. If the PTP synchronization does not work, then `get_time_info` would return the number of seconds since the OS-1 was turned on.
 
-**Not Working**:
-
-![](https://github.com/chenste/autonomy_stack/blob/master/wiki_content/images/before_ptp.png)
-
-**Working**: 
-
-![](https://github.com/chenste/autonomy_stack/blob/master/wiki_content/images/after_ptp.png)
-
 ### Change lidar mode
 
     netcat 192.168.100.12 7501
