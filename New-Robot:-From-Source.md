@@ -1,4 +1,3 @@
-# Build code from source
 ### Requirements
 You will need [ROS Noetic](http://wiki.ros.org/noetic) to build the code. Additionally, you will need to install the following dependencies:
 ```
