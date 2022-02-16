@@ -1,8 +1,6 @@
-# Setting up a New Robot
-
 #### This section lists the hardware requirements to help you setup a real robot to run the autonomy stack. It may be possible to adapt the configuration according to the sensors you have available.
 ​
-## Hardware Requirements
+### Hardware Requirements
 ​
 ##### Companion Computer
 ​
@@ -10,11 +8,11 @@ The companion computer is the computer onboard the quadrotor that will run all t
 ​
 ##### Flight Controller
 ​
-We use the package [kr_mav_control](https://github.com/KumarRobotics/kr_mav_control) to send SO3 commands to different flight controllers such as Snapdragon Flight, Craziflie and PX4. We recommend you use a [Pixhawk 4](https://docs.px4.io/master/en/flight_controller/pixhawk4.html) with PX4 as the flight controller.
+We use the package [kr_mav_control](https://github.com/KumarRobotics/kr_mav_control) to send SO3 commands to different flight controllers such as Snapdragon Flight, Craziflie and PX4. We recommend you use a [Pixhawk 4](https://docs.px4.io/master/en/flight_controller/pixhawk4.html) (FMUv5) with PX4 as the flight controller.
 ​
 ##### LiDAR
 ​
-The LiDAR is used for mappping and can also be used for state estimation. We have tested the stack with the [Ouster OS1](https://ouster.com/) and [Velodyne Puck](https://velodynelidar.com/). Other LiDARs should work fine for mapping as long as they output a 3D Point Cloud. Theoretically, this sensor could be replaced as long as another source of point cloud to build the map is provided. We have tried using stereo depth estimation algorithms to compute the map, but the computational burden is was too high to run real time with the rest of the stack.
+The LiDAR is used for mapping and can also be used for state estimation. We have tested the stack with the [Ouster OS1](https://ouster.com/) and [Velodyne Puck](https://velodynelidar.com/). Other LiDARs should work fine for mapping as long as they output a 3D Point Cloud. Theoretically, this sensor could be replaced as long as another source of point cloud to build the map is provided. We have tried using stereo depth estimation algorithms to compute the map, but the computational burden is was too high to run real time with the rest of the stack.
 ​
 ##### Stereo Camera
 ​
