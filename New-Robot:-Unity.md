@@ -1,4 +1,5 @@
-# NOTE: This is only for internal use since the Unity-based simulation pipeline has not yet been released.
+* NOTE: Currently, this is only for internal use since our Unity-based simulation pipeline has not yet been released.
+
 # Unity Simulation Setup
 
 One may set up the simulator [building the code from source](https://github.com/KumarRobotics/kr_autonomous_flight/blob/master/README.md#build-from-source) or [using Docker](https://github.com/KumarRobotics/kr_autonomous_flight/blob/master/README.md#use-with-docker) .
