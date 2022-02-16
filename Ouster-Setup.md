@@ -1,8 +1,6 @@
-# Setting up a new Ouster LiDAR
-
 ### One time setup
 
-These are bash commands in Linux to setup the connection. These steps only need to happen the first time you set up the laser. After the first time, when you establish the network connection to the sensor, you can just select this created network profile. **Ensure the sensor is powered off and disconnected at this point.**
+These are bash commands in Linux to setup the connection. These steps only need to happen the first time you set up the LiDAR. After the first time, when you establish the network connection to the sensor, you can just select this created network profile. **Ensure the sensor is powered off and disconnected at this point.**
 
 The `[eth name]` is the nework interface you're connecting to. On older Linux systems, that's `eth0` or similar. In newer versions, its `enp...` or `enx...` when you look at the output of `ifconfig`. 
 
