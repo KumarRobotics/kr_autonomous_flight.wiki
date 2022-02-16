@@ -18,7 +18,7 @@ git clone git@github.com:KumarRobotics/kr_autonomous_flight.git
 
 ```
 cd kr_autonomous_flight
-vcs import < /path/to/kr_autonomous_flight/external.yaml
+vcs import < external.yaml
 vcs pull
 cd ../..
 ```
