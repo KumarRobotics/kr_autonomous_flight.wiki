@@ -8,6 +8,7 @@
 * [Unity (currently only for internal use)](https://github.com/KumarRobotics/kr_autonomous_flight/wiki/Unity-Simulation-Setup-(only-for-internal-use))
 
 3. _Real-world Experiment:_
+* [Get Additional Code](https://github.com/KumarRobotics/kr_autonomous_flight/wiki/New-Robot:-Get-Additional-Code)
 * [Hardware Requirements](https://github.com/KumarRobotics/kr_autonomous_flight/wiki/New-Robot:-Hardware-Requirements)
 
 
