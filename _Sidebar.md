@@ -1,7 +1,7 @@
 ### kr_autonomous_flight
 1. _Build and Install:_
 * [Building From Source](https://github.com/KumarRobotics/kr_autonomous_flight/wiki/Building-from-Source)
-* [Using Docker](https://github.com/KumarRobotics/kr_autonomous_flight/wiki/New-Robot:-Using-Docker)
+* [Build Using Docker](https://github.com/KumarRobotics/kr_autonomous_flight/wiki/New-Robot:-Using-Docker)
 
 2. _Simulation Experiment:_
 * [Gazebo](https://github.com/KumarRobotics/kr_autonomous_flight/wiki/Gazebo-Simulation-Setup)
