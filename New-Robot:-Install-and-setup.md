@@ -48,3 +48,18 @@ Set up the communication without a PicoStation: the robot's wifi card needs to b
 
 Set up the communication using a PicoStation: [this document](https://github.com/KumarRobotics/kr_autonomous_flight/wiki/New-Robot:-PicoStation) should be helpful.
 
+
+# **Launch the experiment**:
+ssh into your robot's onboard computer, start a ROS master there.
+
+On the robot side, execute the following command:
+```
+roslaunch real_experiment_launch full_autonomy.launch
+```
+
+On the ground station side, execute the following command:
+```
+roslaunch client_launch client.launch
+```
+
+Then, click the commands and send waypoints using the client GUI, similar to the example shown in [Gazebo instructions](https://github.com/KumarRobotics/kr_autonomous_flight/wiki/Gazebo-Simulation-Setup)
