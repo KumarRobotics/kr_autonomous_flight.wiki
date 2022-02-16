@@ -168,26 +168,30 @@ Calibrate the cameras and IMU, specifying the correct calibration bag, camera to
 
 `kalibr_calibrate_imu_camera --bag cam-imu.bag --cam cam-cam-latest.yaml --imu imu.yaml --target aprilgrid.yaml`
 
-# Convert kalibr yaml format
+### Convert kalibr yaml format
 
 Move into the calib_files directory insider docker:
 
 `cd ~/calib_files`
 
-Run the `convert_kalibr` script. We assume `kalibr.yaml` is the kalibr output yaml, and output.yaml is where you want to save the converted yaml format.
+Run the `convert_kalibr` script. We assume `kalibr.yaml` is the kalibr output yaml, and `output.yaml` is where you want to save the converted yaml format.
 
-`./convert_kalibr -k kalibr.yaml -o output.yaml`
+```
+./convert_kalibr -k kalibr.yaml -o output.yaml
+```
 
-# Update kalibr yaml with new multicam calibration
+### Update kalibr yaml with new multicam calibration
 
-You typically will have to update the camera-camera calibration more frequently than the camera-imu calibration using multicam-calibration.
+You typically will have to update the camera-camera calibration more frequently than the camera-imu calibration using `multicam-calibration`.
 
-Using the output file from the multicam_calibration step, you will thenneed to update the kalibr file to be used by S-MSCKF.
+Using the output file from the multicam_calibration step, you will then eed to update the kalibr file to be used by S-MSCKF.
 
 Move into the calib_files directory insider docker:
 
 `cd ~/calib_files`
 
-Run the `update_kalibr` script. We assume kalibr.yaml is the original kalibr output yaml, and multicam.yaml is recent multicam calibration yaml, and output.yaml is where you want to save the updated yaml format.
+Run the `update_kalibr` script. We assume `kalibr.yaml` is the original kalibr output yaml, and `multicam.yaml` is recent multicam calibration yaml, and output.yaml is where you want to save the updated yaml format.
 
-`./update_kalibr -k kalibr.yaml -m multicam.yaml -o output.yaml`
+```
+./update_kalibr -k kalibr.yaml -m multicam.yaml -o output.yaml
+```
