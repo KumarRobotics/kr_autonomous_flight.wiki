@@ -19,3 +19,5 @@
 
 * [Preflight check](https://github.com/KumarRobotics/kr_autonomous_flight/wiki/New-Robot:-Preflight-check)
 
+4. _Extra features:_
+* [Full coverage experiments](https://github.com/KumarRobotics/kr_autonomous_flight/wiki/Hardware-Requirements)
