@@ -21,9 +21,3 @@
 
 * [Preflight check](https://github.com/KumarRobotics/kr_autonomous_flight/wiki/New-Robot:-Preflight-check)
 
-
-4. _Specific Topics (sensors, ground station, calibration, etc):_
-
-
-
-
