@@ -19,15 +19,15 @@
 
 Open this file `catkin_ws/src/kr_autonomous_flight/autonomy_sim/gazebo_sim/gazebo_utils/launch/full_sim.launch`, and change the x, y, and z positions:
 ```
-  <arg name="x" default="-10"/>
-  <arg name="y" default="-10"/>
-  <arg name="z" default="1.0"/>     
+<arg name="x" default="-10"/>
+<arg name="y" default="-10"/>
+<arg name="z" default="1.0"/>     
 ```
 
 Finally, execute the following command:
 ```
-        source catkin_ws/devel/setup.bash
-        roslaunch gazebo_utils full_sim.launch
+source catkin_ws/devel/setup.bash
+roslaunch gazebo_utils full_sim.launch
 ```
 
 
