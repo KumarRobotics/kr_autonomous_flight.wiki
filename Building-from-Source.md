@@ -1,5 +1,5 @@
 ### Requirements
-The code has been tested with the following setup: [ROS Noetic](http://wiki.ros.org/noetic) + Ubuntu 20.04 + gcc 9.3. 
+The code has been tested with the following setup: [ROS Noetic](http://wiki.ros.org/noetic) + Ubuntu 20.04 + GCC 9.3. 
 
 Additionally, you will need to install the following dependencies:
 ```
