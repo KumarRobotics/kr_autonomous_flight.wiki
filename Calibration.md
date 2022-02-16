@@ -138,9 +138,11 @@ Move into the calib_files directory insider docker:
 
 Run the `convert_kalibr` script. We assume `kalibr.yaml` is the kalibr output yaml, and `output.yaml` is where you want to save the converted yaml format.
 
-`./convert_kalibr -k kalibr.yaml -o output.yaml`
+```
+./convert_kalibr -k kalibr.yaml -o output.yaml
+```
 
-# Update kalibr yaml with new multicam calibration
+### Update kalibr yaml with new multicam calibration
 
 You typically will have to update the camera-camera calibration more frequently than the camera-imu calibration using multicam-calibration.
 
@@ -152,4 +154,6 @@ Move into the calib_files directory insider docker:
 
 Run the `update_kalibr` script. We assume kalibr.yaml is the original kalibr output yaml, and multicam.yaml is recent multicam calibration yaml, and output.yaml is where you want to save the updated yaml format.
 
-`./update_kalibr -k kalibr.yaml -m multicam.yaml -o output.yaml`
+```
+./update_kalibr -k kalibr.yaml -m multicam.yaml -o output.yaml
+```
