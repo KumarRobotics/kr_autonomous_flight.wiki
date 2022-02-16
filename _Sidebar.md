@@ -4,8 +4,8 @@
 * [Using Docker](https://github.com/KumarRobotics/kr_autonomous_flight/wiki/New-Robot:-Using-Docker)
 
 2. _Simulation Experiment:_
-* [Gazebo](https://github.com/KumarRobotics/kr_autonomous_flight/wiki/New-Robot:-Gazebo)
-* [Unity (currently only for internal use)](https://github.com/KumarRobotics/kr_autonomous_flight/wiki/New-Robot:-Unity)
+* [Gazebo](https://github.com/KumarRobotics/kr_autonomous_flight/wiki/Gazebo-Simulation-Setup)
+* [Unity (currently only for internal use)](https://github.com/KumarRobotics/kr_autonomous_flight/wiki/Unity-Simulation-Setup-(only-for-internal-use))
 
 3. _Real-world Experiment:_
 * [Hardware Requirements](https://github.com/KumarRobotics/kr_autonomous_flight/wiki/New-Robot:-Hardware-Requirements)
