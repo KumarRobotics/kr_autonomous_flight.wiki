@@ -17,7 +17,6 @@
   * [Ouster PTP](https://github.com/KumarRobotics/kr_autonomous_flight/wiki/New-Robot:-Ouster-OS-1)
   * [Jetson NX Setup](https://github.com/KumarRobotics/kr_autonomous_flight/wiki/Jetson-NX-Setup)
   * [Stereo IMU Spinnaker (deprecated, replaced by OVC3)](https://github.com/KumarRobotics/kr_autonomous_flight/wiki/New-Robot:-Stereo-IMU)
-* [Get Additional Code](https://github.com/KumarRobotics/kr_autonomous_flight/wiki/New-Robot:-Get-Additional-Code)
 * [Install and setup](https://github.com/KumarRobotics/kr_autonomous_flight/wiki/New-Robot:-Install-and-setup)
 
 
