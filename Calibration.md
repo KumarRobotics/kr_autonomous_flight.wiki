@@ -1,5 +1,3 @@
-**NOTE: Use equidistant distortion model! radtan does not work properly with multicam**
-
 Calibration uses [multicam_calibration](https://github.com/KumarRobotics/multicam_calibration) and [kalibr](https://github.com/ethz-asl/kalibr).
 
 Before executing these steps, you should collect 2 rosbags with stereo camera and imu data. The first bag is for camera-camera calibration and consists of a static robot and moving calibration board. The second bag is for camera-imu calibration and consists of a static calibration board and moving robot. To see the motions, you can watch this [video](https://www.youtube.com/watch?v=puNXsnrYWTY).
