@@ -15,6 +15,12 @@
 
 **A video tutorial**: TODO
 
+You can also save your waypoints (using the "save waypoints" bottom in our RVIZ window) as YAML file. Next time when you want to execute the same mission, you can load the waypoints you saved, as the example shown [here](https://youtu.be/l1esgtJ4C6s?t=49). The waypoint.yaml file should have x, y, z position information, and in the following format:
+```
+- position: [40.03, -70.81, 5.00]
+- position: [-86.49, -68.23, 5.00]
+```
+
 **Change the take-off position (optional)**:
 
 Open this file `catkin_ws/src/kr_autonomous_flight/autonomy_sim/gazebo_sim/gazebo_utils/launch/full_sim.launch`, and change the x, y, and z positions:
