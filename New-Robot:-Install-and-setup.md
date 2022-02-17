@@ -62,7 +62,7 @@ On the ground station side, execute the following command:
 roslaunch client_launch client.launch
 ```
 
-Then, click the commands and send waypoints using the client rqt GUI, similar to the example shown in [Gazebo instructions](https://github.com/KumarRobotics/kr_autonomous_flight/wiki/Gazebo-Simulation-Setup).
+Then, click the commands and send waypoints using the client rqt GUI, similar to the example shown in [Gazebo instructions](https://github.com/KumarRobotics/kr_autonomous_flight/wiki/Gazebo-Simulation-Setup#using-our-example-environment).
 
 Click `motors on` after the robot gets commands (i.e., when the commands in rqt GUI window become non-zero). Wait for several seconds, click `take off` in rqt GUI, and you should see the UAV take off.
 
