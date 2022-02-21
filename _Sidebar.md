@@ -17,7 +17,7 @@
   * [Ouster PTP](https://github.com/KumarRobotics/kr_autonomous_flight/wiki/New-Robot:-Ouster-OS-1)
 * [Install and setup](https://github.com/KumarRobotics/kr_autonomous_flight/wiki/New-Robot:-Install-and-setup)
 * [Preflight check](https://github.com/KumarRobotics/kr_autonomous_flight/wiki/New-Robot:-Preflight-check)
-* [Launch experiment](https://github.com/KumarRobotics/kr_autonomous_flight/wiki/New-Robot:-Launch-experiment)
+* [Launch experiment and gain tuning](https://github.com/KumarRobotics/kr_autonomous_flight/wiki/New-Robot:-Launch-experiment)
 
 4. _Extra features:_
 * [Full coverage experiments](https://github.com/KumarRobotics/kr_autonomous_flight/wiki/Full-coverage-experiments)
