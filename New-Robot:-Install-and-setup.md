@@ -36,6 +36,8 @@ catkin build
 
 `catkin_ws/src/kr_autonomous_flight/autonomy_core/map_plan/map_plan_launch/config/mapper.yaml`
 
+`catkin_ws/src/kr_autonomous_flight/autonomy_real/real_experiment_launch/launch/full_autonomy.launch` (refer to
+`catkin_ws/src/kr_autonomous_flight/autonomy_sim/gazebo_sim/gazebo_utils/launch/full_sim.launch` for explanation on related parameters)
 
 
 
