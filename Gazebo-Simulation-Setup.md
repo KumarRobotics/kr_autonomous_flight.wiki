@@ -13,7 +13,7 @@
 
 ### **Using our example environment**:
 
-**A video tutorial**: TODO
+**A video tutorial**: [link](https://drive.google.com/drive/folders/1_u_9vhmQYLvpo80egivIvrqPKD28iv4K?usp=sharing)
 
 You can also save your waypoints (using the "save waypoints" bottom in our RVIZ window) as YAML file. Next time when you want to execute the same mission, you can load the waypoints you saved, as the example shown [here](https://youtu.be/l1esgtJ4C6s?t=49). The waypoint.yaml file should have x, y, z position information, and in the following format:
 ```
