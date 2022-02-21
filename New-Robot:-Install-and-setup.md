@@ -32,7 +32,7 @@ catkin build
 
 
 ## **Important parameter files you should modify according to your purpose**:
-`catkin_ws/src/kr_autonomous_flight/autonomy_core/control/control_launch/config/trackers_mp.yaml`
+`catkin_ws/src/kr_autonomous_flight/autonomy_core/control/control_launch/config/tracker_params_mp.yaml`
 
 `catkin_ws/src/kr_autonomous_flight/autonomy_core/map_plan/map_plan_launch/config/mapper.yaml`
 
