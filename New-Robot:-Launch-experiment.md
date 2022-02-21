@@ -4,7 +4,7 @@ Make sure your attitude controller and position controller gains are both well t
 
 Attitude controller gains should be tuned first, by flying manually and change the gains (MC_xxx) in Qgroundcontrol software if you are using Pixhawk flight controller.
 
-Position controller gains can be tuned by modifying the kr_autonomous_flight/autonomy_real/real_experiment_launch/config/so3_control_gains.yaml file. The explanation of the parameters in the controller gains YAML file can be found here: https://github.com/KumarRobotics/kr_autonomous_flight/wiki/Position-controller-gains-and-parameters-(so3_control)
+Position controller gains can be tuned by modifying the `kr_autonomous_flight/autonomy_real/real_experiment_launch/config/so3_control_gains.yaml` file. The explanation of the parameters in the controller gains YAML file can be found here: https://github.com/KumarRobotics/kr_autonomous_flight/wiki/Position-controller-gains-and-parameters-(so3_control)
 
 # **Launch the experiment**:
 ssh into your robot's onboard computer, start a ROS master there.
