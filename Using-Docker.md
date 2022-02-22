@@ -12,10 +12,9 @@ To get the images, you just need to do:
 ```
 # For simulation
 docker pull kumarrobotics/autonomy:state_machine
-# For the real-world experiment running on the robot
-docker pull kumarrobotics/autonomy:FIXME
-# For the real-world experiment client
 docker pull kumarrobotics/autonomy:client
+docker pull kumarrobotics/autonomy:control
+docker pull kumarrobotics/autonomy:map_plan
 ```
 ### How to build Docker images
 
