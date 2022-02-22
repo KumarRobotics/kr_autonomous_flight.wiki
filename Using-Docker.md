@@ -10,7 +10,6 @@ We build and push automatically our docker images to the [KumarRobotics DockerHu
 
 To get the images, you just need to do:
 ```
-# For simulation
 docker pull kumarrobotics/autonomy:state_machine
 docker pull kumarrobotics/autonomy:client
 docker pull kumarrobotics/autonomy:control
