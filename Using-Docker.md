@@ -18,10 +18,16 @@ docker pull kumarrobotics/autonomy:sim
 ```
 ### How to build Docker images
 
+### Core Components
 If you need to build a Docker image locally, you may do it as follows. Replace
 `img_name` with the name of the image you would like to build (`base`,
 `calibration`, `client`,...).
 
 ```
 IMG=base; docker build -t "kumarrobotics/autonomy:$IMG" -f "autonomy_core/$IMG/Dockerfile" .
+```
+
+### Gazebo Sim
+```
+IMG=sim; docker build -t "kumarrobotics/autonomy:$IMG" -f "autonomy_sim/Dockerfile" .
 ```
