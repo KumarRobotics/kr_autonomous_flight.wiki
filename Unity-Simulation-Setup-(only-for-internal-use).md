@@ -1,4 +1,4 @@
-# **NOTE: this page is only for internal use since our Unity-based simulation pipeline has not been released yet.**
+**NOTE: this page is only for internal use since our Unity-based simulation pipeline has not been released yet.**
 
 One may set up the simulator [building the code from source](https://github.com/KumarRobotics/kr_autonomous_flight/wiki/Building-from-Source) or [using Docker](https://github.com/KumarRobotics/kr_autonomous_flight/wiki/Build-Using-Docker).
 
