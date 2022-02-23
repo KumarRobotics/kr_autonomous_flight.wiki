@@ -1,3 +1,5 @@
+**Credit: Steven Chen, Guilherme Nardari, Vaibhav Arcot **
+
 **Follow These Steps Before Every Flight**
 
 These are lessons learned from crashes
