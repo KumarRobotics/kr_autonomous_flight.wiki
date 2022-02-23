@@ -14,6 +14,7 @@ docker pull kumarrobotics/autonomy:state_machine
 docker pull kumarrobotics/autonomy:client
 docker pull kumarrobotics/autonomy:control
 docker pull kumarrobotics/autonomy:map_plan
+docker pull kumarrobotics/autonomy:sim
 ```
 ### How to build Docker images
 
