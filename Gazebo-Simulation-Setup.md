@@ -4,7 +4,7 @@
 
 [Build from source](https://github.com/KumarRobotics/kr_autonomous_flight/wiki/Building-from-Source)
 
-[Using docker](https://github.com/KumarRobotics/kr_autonomous_flight/wiki/Build-Using-Docker)
+[Using docker](https://github.com/KumarRobotics/kr_autonomous_flight/wiki/Using-Docker)
 
 ### **Important parameter files you should modify according to your purpose**:
 `catkin_ws/src/kr_autonomous_flight/autonomy_core/control/control_launch/config/tracker_params_mp.yaml`
