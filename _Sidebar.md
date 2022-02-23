@@ -19,10 +19,12 @@
 * [Preflight check](https://github.com/KumarRobotics/kr_autonomous_flight/wiki/New-Robot:-Preflight-check)
 * [Launch experiment and gain tuning](https://github.com/KumarRobotics/kr_autonomous_flight/wiki/New-Robot:-Launch-experiment)
 
-4. _Extra features:_
+4. _Supported features:_
 * [Running with (Semantic) SLAM](https://github.com/KumarRobotics/kr_autonomous_flight/wiki/Running-with-SLAM)
 * [LIDAR-only autonomous flight](https://github.com/KumarRobotics/kr_autonomous_flight/wiki/LIDAR-only-autonomous-flight)
 * [Full coverage experiments](https://github.com/KumarRobotics/kr_autonomous_flight/wiki/Full-coverage-experiments)
+
+5. _Customize configurations:_
 * [Edit state machine layout](https://github.com/KumarRobotics/kr_autonomous_flight/wiki/Edit-state-machine-layout)
 * [Change default waypoint height](https://github.com/KumarRobotics/kr_autonomous_flight/wiki/Change-dafult-waypoint-height)
 
