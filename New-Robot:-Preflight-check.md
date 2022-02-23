@@ -1,4 +1,4 @@
-**Credit: Steven Chen, Guilherme Nardari, Vaibhav Arcot **
+Credit: Steven Chen, Guilherme Nardari, Vaibhav Arcot 
 
 **Follow These Steps Before Every Flight**
 
