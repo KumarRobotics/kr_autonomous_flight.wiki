@@ -7,8 +7,6 @@ If you are a developer who will make changes to this code stack, building from s
 ### Build from Source
 1. **Build the arl-unity-ros simulator**: follow the [build from source instructions](https://gitlab.sitcore.net/arl/robotics-simulation/arl-unity-ros#building-from-source).
 
-If the robot crashes during take-off (flips), then, you need to checkout the arl-unity-ros to this commit `816631f`
-
     For any errors related to rosflight, try the following:
     ```
     cd ~/arl-unity-ros (your arl-unity-ros workspace folder)
@@ -18,10 +16,10 @@ If the robot crashes during take-off (flips), then, you need to checkout the arl
     catkin clean
     catkin build -DCMAKE_BUILD_TYPE=Release
     ```
-    If this still does not work, download the rosflight.zip file from
-    [here](https://drive.google.com/drive/folders/1pbBVoYd5NfYJhfe-Of0q2kD70HWSEeNK?usp=sharing),
-    unzip it and use the extracted folder to replace the /src/external/rosflight
-    folder in your workspace, then
+If this still does not work, download the rosflight.zip file from
+[here](https://drive.google.com/drive/folders/1pbBVoYd5NfYJhfe-Of0q2kD70HWSEeNK?usp=sharing),
+unzip it and use the extracted folder to replace the /src/external/rosflight
+folder in your workspace, then
     ```
     cd ~/arl-unity-ros (your arl-unity-ros workspace folder)
     catkin clean
@@ -70,11 +68,15 @@ If the robot crashes during take-off (flips), then, you need to checkout the arl
         Wait for several seconds, click “take off” in rqt GUI, and you should see the UAV take off.
 
         **Troubleshooting**
+        If the robot crashes during take-off (flips), you need to checkout the arl-unity-ros to this commit `816631f`
+
         If the robot does not take off. You don't have to relaunch. Instead, you can try clicking the rqt GUI again in the following order:
         ```
         motors off -> motors on -> take off
         ```
         If the robot still does not take off, kill everything and relaunch.
+
+
 
     2.  **Scenario 2: Customize and run in your own environments + use ground truth pose**
 
