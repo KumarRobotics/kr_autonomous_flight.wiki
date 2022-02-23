@@ -1,4 +1,4 @@
-**Word of caution**: note that the code stack is developed and tested primarily in our customized Unity-based simulator, which provides photo-realistic sensor data for our perception algorithms (stereo VIO, semantic SLAM, etc.). We also provide support for the Gazebo simulator, where the perception-related modules are simplified (using ground-truth pose, and point clouds for obstacle avoidance), so that the general public can test our stack without much effort:
+**Word of caution**: note that the code stack is developed and tested primarily in our customized Unity-based simulator, which provides photo-realistic sensor data for our perception algorithms (stereo VIO, semantic SLAM, etc.). We also provide support for the Gazebo simulator, where the perception-related modules are simplified (using ground-truth pose, and point clouds for obstacle avoidance), so that the general public can test our stack without much effort.
 
 ### **Building and installing the autonomy stack**:
 
@@ -13,17 +13,43 @@
 
 `catkin_ws/src/kr_autonomous_flight/autonomy_sim/gazebo_sim/gazebo_utils/launch/full_sim.launch`
 
-### **Video tutorials**:
+
+### **Running experiments**:
+
+You can just follow our **video tutorials**, which show the full process of running experiments in the simulator:
+
 https://drive.google.com/drive/folders/1_u_9vhmQYLvpo80egivIvrqPKD28iv4K?usp=sharing
 
 
-### **Using our example environment**:
+**Step 1: Launch the experiment**:
 
-You can also save your waypoints (using the "save waypoints" bottom in our RVIZ window) as YAML file. Next time when you want to execute the same mission, you can load the waypoints you saved, as the example shown [here](https://youtu.be/l1esgtJ4C6s?t=49). The waypoint.yaml file should have x, y, z position information, and in the following format:
+```
+source catkin_ws/devel/setup.bash
+roslaunch gazebo_utils full_sim.launch
+```
+
+**Step 2: Take off**:
+
+Then, click `motors on` after the robot gets commands (keep your eye on the commands in rqt GUI window, in the beginning, they are all 0, but when the robot gets commands, they will have decimal places, e.g., 0.0). Wait for several seconds, click `take off` in rqt GUI, and you should see the UAV take off.
+
+**Troubleshooting** 
+
+If the robot does not take off. You don't have to relaunch. Instead, you can try clicking the rqt GUI again in the following order:
+`motors off -> motors on -> take off`
+If the robot still does not take off, kill the ROS master and relaunch.
+
+
+**Step 3: Send waypoints**:
+
+After the robot takes off, you can click the `Waypoint Nav` button on the top of RVIZ, drag it to where you want in the map, and click again to place the waypoint. Next, click `Publish Waypoints` on the lower-left panel of RVIZ. Finally, click `Execute waypoint mission` in the rqt GUI. 
+
+You can save your waypoints (using the "save waypoints" bottom in our RVIZ window) as YAML file. Next time when you want to execute the same mission, you can load the waypoints you saved, as the example shown [here](https://youtu.be/l1esgtJ4C6s?t=49). The waypoint.yaml file should have x, y, z position information, and in the following format:
 ```
 - position: [40.03, -70.81, 5.00]
 - position: [-86.49, -68.23, 5.00]
 ```
+
+### **Customize your experiments**:
 
 **Change the take-off position (optional)**:
 
@@ -34,27 +60,11 @@ Open this file `catkin_ws/src/kr_autonomous_flight/autonomy_sim/gazebo_sim/gazeb
 <arg name="z" default="1.0"/>     
 ```
 
-**Finally, execute the following command**:
-```
-source catkin_ws/devel/setup.bash
-roslaunch gazebo_utils full_sim.launch
-```
 
-Then, click `motors on` after the robot gets commands (keep your eye on the commands in rqt GUI window, in the beginning, they are all 0, but when the robot gets commands, they will have decimal places, e.g., 0.0). Wait for several seconds, click `take off` in rqt GUI, and you should see the UAV take off.
+**Using your own environment**:
 
-(Troubleshooting) If the robot does not take off. You don't have to relaunch. Instead, you can try clicking the rqt GUI again in the following order:
-`motors off -> motors on -> take off`
-If the robot still does not take off, kill the ROS master and relaunch.
-
-
-
-### **Using your own environment**:
-
-**Specify your environment**:
-
-`catkin_ws/src/mrsl_quadrotor/mrsl_quadrotor_launch/launch/spawn.launch`
-
-Change the value of "world_name" in the following line
+Open this file:
+`catkin_ws/src/mrsl_quadrotor/mrsl_quadrotor_launch/launch/spawn.launch`, and change the value of "world_name" in the following line
 ```
 <arg name="world_name" value="$(find mrsl_quadrotor_description)/worlds/$(arg world).world"/>
 ```
