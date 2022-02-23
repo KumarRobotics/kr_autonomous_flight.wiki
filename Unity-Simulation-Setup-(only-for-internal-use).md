@@ -7,6 +7,8 @@ If you are a developer who will make changes to this code stack, building from s
 ### Build from Source
 1. **Build the arl-unity-ros simulator**: follow the [build from source instructions](https://gitlab.sitcore.net/arl/robotics-simulation/arl-unity-ros#building-from-source).
 
+If the robot crashes during take-off (flips), then, you need to checkout the arl-unity-ros to this commit `816631f`
+
     For any errors related to rosflight, try the following:
     ```
     cd ~/arl-unity-ros (your arl-unity-ros workspace folder)
