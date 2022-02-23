@@ -21,6 +21,7 @@
 
 4. _Extra features:_
 * [Running with (Semantic) SLAM](https://github.com/KumarRobotics/kr_autonomous_flight/wiki/Running-with-SLAM)
+* [LIDAR-only autonomous flight (no cameras needed)](https://github.com/KumarRobotics/kr_autonomous_flight/wiki/LIDAR-only-autonomous-flight)
 * [Full coverage experiments](https://github.com/KumarRobotics/kr_autonomous_flight/wiki/Full-coverage-experiments)
 * [Edit state machine layout](https://github.com/KumarRobotics/kr_autonomous_flight/wiki/Edit-state-machine-layout)
 * [Change default waypoint height](https://github.com/KumarRobotics/kr_autonomous_flight/wiki/Change-dafult-waypoint-height)
