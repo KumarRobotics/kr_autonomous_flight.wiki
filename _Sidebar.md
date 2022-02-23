@@ -20,8 +20,8 @@
 * [Launch experiment and gain tuning](https://github.com/KumarRobotics/kr_autonomous_flight/wiki/New-Robot:-Launch-experiment)
 
 4. _Extra features:_
+* [Running with (Semantic) SLAM](https://github.com/KumarRobotics/kr_autonomous_flight/wiki/Running-with-SLAM)
 * [Full coverage experiments](https://github.com/KumarRobotics/kr_autonomous_flight/wiki/Full-coverage-experiments)
 * [Edit state machine layout](https://github.com/KumarRobotics/kr_autonomous_flight/wiki/Edit-state-machine-layout)
 * [Change default waypoint height](https://github.com/KumarRobotics/kr_autonomous_flight/wiki/Change-dafult-waypoint-height)
-* [Running with (Semantic) SLAM](https://github.com/KumarRobotics/kr_autonomous_flight/wiki/Running-with-SLAM)
 
