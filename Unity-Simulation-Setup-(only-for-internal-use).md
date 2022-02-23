@@ -16,15 +16,18 @@ If you are a developer who will make changes to this code stack, building from s
     catkin clean
     catkin build -DCMAKE_BUILD_TYPE=Release
     ```
+
 If this still does not work, download the rosflight.zip file from
 [here](https://drive.google.com/drive/folders/1pbBVoYd5NfYJhfe-Of0q2kD70HWSEeNK?usp=sharing),
 unzip it and use the extracted folder to replace the /src/external/rosflight
 folder in your workspace, then
+
     ```
     cd ~/arl-unity-ros (your arl-unity-ros workspace folder)
     catkin clean
     catkin build -DCMAKE_BUILD_TYPE=Release
     ```
+
 2. **Build the autonomy stack**:
     1. **Download third party dependencies**: We use [vcstool](https://github.com/dirk-thomas/vcstool) to clone thrid-party repos. You may install it with apt `sudo apt-get install python3-vcstool`.
         ```
