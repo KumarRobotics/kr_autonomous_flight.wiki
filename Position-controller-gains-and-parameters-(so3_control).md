@@ -3,16 +3,19 @@ Our position controller requires two parameters to be configured:
  - Thrust/rpm and rpm/throttle parameters
  - PID Gains
 
-### Quadcopter Parameters
+### Propeller coefficients
 TODO: Alex could you write something/point to some resources about how to find these
-```
-<arg name="thrust_vs_rpm_coeff_a" default="4.424e-7"/>
-<arg name="thrust_vs_rpm_coeff_b" default="-2.846e-4"/>
-<arg name="thrust_vs_rpm_coeff_c" default="1.780e-1"/>
 
-<arg name="rpm_vs_throttle_coeff_a" default="5548"/>
-<arg name="rpm_vs_throttle_coeff_b" default="457.2"/>
+You will need to update the following propeller parameters in SO3_command_to_mavros.launch ([here](https://github.com/KumarRobotics/kr_autonomous_flight/blob/master/autonomy_core/interface/px4_interface_launch/launch/SO3_command_to_mavros.launch)) according to the following equation:
+Thrust = a * RPM^2 + b * RPM + c (thrust is in Newton not grams-force)
 ```
+<arg name="thrust_vs_rpm_coeff_a" default="8.401e-7"/>
+<arg name="thrust_vs_rpm_coeff_b" default="-1.400e-3"/>
+<arg name="thrust_vs_rpm_coeff_c" default="1.12"/>
+```
+
+TODO: Alex could you write something/point to some resources about how to find these
+
 ### PID Control Gains
 ```
 used gains:
