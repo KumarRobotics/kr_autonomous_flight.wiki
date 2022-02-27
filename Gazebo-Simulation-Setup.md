@@ -97,6 +97,6 @@ catkin_ws/src/kr_autonomous_flight/autonomy_sim/gazebo_sim/gazebo_utils/config/f
 The explanation of the parameters in the controller gains YAML file can be found here: https://github.com/KumarRobotics/kr_autonomous_flight/wiki/Position-controller-gains-and-parameters-(so3_control)
 
 ## **4. Running with multiple robots**:
-Use different frame_prefix for different robots. For detail refer to: [this file](https://github.com/KumarRobotics/mrsl_quadrotor/blob/master/mrsl_quadrotor_launch/launch/spawn.launch).
+Use different frame_prefix for different robots in [this file](https://github.com/KumarRobotics/mrsl_quadrotor/blob/master/mrsl_quadrotor_launch/launch/spawn.launch). Refer to [this document](https://github.com/KumarRobotics/kr_mav_control/blob/master/doc/MultiGazebo.md) for more instructions.
 
 
