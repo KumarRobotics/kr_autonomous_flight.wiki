@@ -1,6 +1,6 @@
 **Word of caution**: note that the code stack is developed and tested primarily in our customized Unity-based simulator, which provides photo-realistic sensor data for our perception algorithms (stereo VIO, semantic SLAM, etc.). We also provide support for the Gazebo simulator, where the perception-related modules are simplified (using ground-truth pose, and point clouds for obstacle avoidance), so that the general public can test our stack without much effort.
 
-### **1. Building and installing the autonomy stack**:
+## **1. Building and installing the autonomy stack**:
 
 [Build from source](https://github.com/KumarRobotics/kr_autonomous_flight/wiki/Building-from-Source)
 
@@ -14,7 +14,7 @@
 `catkin_ws/src/kr_autonomous_flight/autonomy_sim/gazebo_sim/gazebo_utils/launch/full_sim.launch`
 
 
-### **2. Running experiments**:
+## **2. Running experiments**:
 
 You can just follow our **video tutorials**, which show the full process of running experiments in the simulator:
 
@@ -39,7 +39,7 @@ https://drive.google.com/drive/folders/1_u_9vhmQYLvpo80egivIvrqPKD28iv4K?usp=sha
 
 Then, click `motors on` after the robot gets commands (keep your eye on the commands in rqt GUI window, in the beginning, they are all 0, but when the robot gets commands, they will have decimal places, e.g., 0.0). Wait for several seconds, click `take off` in rqt GUI, and you should see the UAV take off.
 
-**Troubleshooting** 
+_Troubleshooting_
 
 If the robot does not take off. You don't have to relaunch. Instead, you can try clicking the rqt GUI again in the following order:
 `motors off -> motors on -> take off`
@@ -56,7 +56,7 @@ You can save your waypoints (using the "save waypoints" bottom in our RVIZ windo
 - position: [-86.49, -68.23, 5.00]
 ```
 
-### **3. Customize your experiments**:
+## **3. Customize your experiments**:
 
 **Change the take-off position (optional)**:
 
