@@ -67,6 +67,8 @@ Open this file `catkin_ws/src/kr_autonomous_flight/autonomy_sim/gazebo_sim/gazeb
 <arg name="z" default="1.0"/>     
 ```
 
+**Other example robots and environments that we provide**:
+https://github.com/KumarRobotics/mrsl_quadrotor
 
 **Using your own environment**:
 
