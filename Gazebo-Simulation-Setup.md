@@ -1,6 +1,6 @@
 **Word of caution**: note that the code stack is developed and tested primarily in our customized Unity-based simulator, which provides photo-realistic sensor data for our perception algorithms (stereo VIO, semantic SLAM, etc.). We also provide support for the Gazebo simulator, where the perception-related modules are simplified (using ground-truth pose, and point clouds for obstacle avoidance), so that the general public can test our stack without much effort.
 
-### **Building and installing the autonomy stack**:
+### **1. Building and installing the autonomy stack**:
 
 [Build from source](https://github.com/KumarRobotics/kr_autonomous_flight/wiki/Building-from-Source)
 
@@ -14,7 +14,7 @@
 `catkin_ws/src/kr_autonomous_flight/autonomy_sim/gazebo_sim/gazebo_utils/launch/full_sim.launch`
 
 
-### **Running experiments**:
+### **2. Running experiments**:
 
 You can just follow our **video tutorials**, which show the full process of running experiments in the simulator:
 
@@ -56,7 +56,7 @@ You can save your waypoints (using the "save waypoints" bottom in our RVIZ windo
 - position: [-86.49, -68.23, 5.00]
 ```
 
-### **Customize your experiments**:
+### **3. Customize your experiments**:
 
 **Change the take-off position (optional)**:
 
