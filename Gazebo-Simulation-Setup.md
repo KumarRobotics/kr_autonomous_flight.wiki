@@ -73,7 +73,7 @@ https://github.com/KumarRobotics/mrsl_quadrotor
 **Using your own environment**:
 
 Open this file:
-`catkin_ws/src/mrsl_quadrotor/mrsl_quadrotor_launch/launch/spawn.launch`, and change the value of "world_name" in the following line
+`catkin_ws/src/mrsl_quadrotor/mrsl_quadrotor_launch/launch/gazebo.launch`, and change the value of "world_name" in the following line
 ```
 <arg name="world_name" value="$(find mrsl_quadrotor_description)/worlds/$(arg world).world"/>
 ```
