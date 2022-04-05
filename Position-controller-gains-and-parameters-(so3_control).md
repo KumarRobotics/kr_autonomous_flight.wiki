@@ -4,8 +4,6 @@ Our position controller requires two parameters to be configured:
  - PID Gains
 
 ### Propeller coefficients
-TODO: Alex could you write something/point to some resources about how to find these
-
 You will need to update the following propeller parameters in SO3_command_to_mavros.launch ([here](https://github.com/KumarRobotics/kr_autonomous_flight/blob/master/autonomy_core/interface/px4_interface_launch/launch/SO3_command_to_mavros.launch)) 
 
 (1) Thrust vs RPM parameters, according to the following equation:
