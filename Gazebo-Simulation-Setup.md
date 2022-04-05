@@ -31,6 +31,7 @@ https://drive.google.com/drive/folders/1_u_9vhmQYLvpo80egivIvrqPKD28iv4K?usp=sha
     ```
  - If you used Docker:
     ```
+    cd ~/catkin_ws/src/kr_autonomous_flight
     ./autonomy_sim/docker/run.sh
     roslaunch gazebo_utils full_sim.launch
     ```
