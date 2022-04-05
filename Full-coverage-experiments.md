@@ -1,6 +1,6 @@
 ## **Building additional packages**
 ```
-cd catkin_ws/src/kr_autonomous_flight
+cd ~/catkin_ws/src/kr_autonomous_flight
 vcs import < external_coverage_planner.yaml
 vcs pull
 cd ../..
