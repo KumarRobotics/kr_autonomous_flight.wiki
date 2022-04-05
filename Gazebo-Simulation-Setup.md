@@ -7,11 +7,11 @@
 [Using Docker](https://github.com/KumarRobotics/kr_autonomous_flight/wiki/Using-Docker)
 
 ### **Important parameter files you should modify according to your purpose**:
-`catkin_ws/src/kr_autonomous_flight/autonomy_core/control/control_launch/config/tracker_params_mp.yaml`
+`~/catkin_ws/src/kr_autonomous_flight/autonomy_core/control/control_launch/config/tracker_params_mp.yaml`
 
-`catkin_ws/src/kr_autonomous_flight/autonomy_core/map_plan/map_plan_launch/config/mapper.yaml`
+`~/catkin_ws/src/kr_autonomous_flight/autonomy_core/map_plan/map_plan_launch/config/mapper.yaml`
 
-`catkin_ws/src/kr_autonomous_flight/autonomy_sim/gazebo_sim/gazebo_utils/launch/full_sim.launch`
+`~/catkin_ws/src/kr_autonomous_flight/autonomy_sim/gazebo_sim/gazebo_utils/launch/full_sim.launch`
 
 
 ## **2. Running experiments**:
@@ -26,7 +26,7 @@ https://drive.google.com/drive/folders/1_u_9vhmQYLvpo80egivIvrqPKD28iv4K?usp=sha
  - If you built from source:
 
     ```
-    source catkin_ws/devel/setup.bash
+    source ~/catkin_ws/devel/setup.bash
     roslaunch gazebo_utils full_sim.launch
     ```
  - If you used Docker:
@@ -60,7 +60,7 @@ You can save your waypoints (using the "save waypoints" bottom in our RVIZ windo
 
 **Change the take-off position (optional)**:
 
-Open this file `catkin_ws/src/kr_autonomous_flight/autonomy_sim/gazebo_sim/gazebo_utils/launch/full_sim.launch`, and change the x, y, and z positions:
+Open this file `~/catkin_ws/src/kr_autonomous_flight/autonomy_sim/gazebo_sim/gazebo_utils/launch/full_sim.launch`, and change the x, y, and z positions:
 ```
 <arg name="x" default="-10"/>
 <arg name="y" default="-10"/>
@@ -73,7 +73,7 @@ https://github.com/KumarRobotics/mrsl_quadrotor
 **Using your own environment**:
 
 Open this file:
-`catkin_ws/src/mrsl_quadrotor/mrsl_quadrotor_launch/launch/gazebo.launch`, and change the value of "world_name" in the following line
+`~/catkin_ws/src/mrsl_quadrotor/mrsl_quadrotor_launch/launch/gazebo.launch`, and change the value of "world_name" in the following line
 ```
 <arg name="world_name" value="$(find mrsl_quadrotor_description)/worlds/$(arg world).world"/>
 ```
@@ -86,14 +86,14 @@ to point to the Gazebo world file of your own, i.e.,
 
 You can also make further changes, e.g. use different robots, refer to the following files for details:
 `
-catkin_ws/src/kr_autonomous_flight/autonomy_sim/gazebo_sim/gazebo_utils/launch/simulation.launch 
-catkin_ws/src/mrsl_quadrotor/mrsl_quadrotor_launch/launch/spawn.launch 
-catkin_ws/src/mrsl_quadrotor/mrsl_quadrotor_launch/launch/gazebo.launch 
+~/catkin_ws/src/kr_autonomous_flight/autonomy_sim/gazebo_sim/gazebo_utils/launch/simulation.launch 
+~/catkin_ws/src/mrsl_quadrotor/mrsl_quadrotor_launch/launch/spawn.launch 
+~/catkin_ws/src/mrsl_quadrotor/mrsl_quadrotor_launch/launch/gazebo.launch 
 `
 
 **Be careful:** only the default robot falcon4_os1_XXX have well-tuned gains, once you change the robot, you need to re-tune controller gains, by changing the following file
 `
-catkin_ws/src/kr_autonomous_flight/autonomy_sim/gazebo_sim/gazebo_utils/config/falcon4_os1_so3_gains.yaml
+~/catkin_ws/src/kr_autonomous_flight/autonomy_sim/gazebo_sim/gazebo_utils/config/falcon4_os1_so3_gains.yaml
 ` 
 
 The explanation of the parameters in the controller gains YAML file can be found here: https://github.com/KumarRobotics/kr_autonomous_flight/wiki/Position-controller-gains-and-parameters-(so3_control)
