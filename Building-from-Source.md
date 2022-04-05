@@ -11,8 +11,8 @@ sudo apt install  python3-catkin-tools python3-rosdep python3-rosinstall python3
 ### Cloning the repo
 1. Create a folder for your work environment, and clone the repo inside
 ```
-mkdir -p catkin_ws/src
-cd catkin_ws/src
+mkdir -p ~/catkin_ws/src
+cd ~/catkin_ws/src
 git clone git@github.com:KumarRobotics/kr_autonomous_flight.git
 ```
 2. Get the dependencies
