@@ -17,7 +17,7 @@ On the ground station (a PC you use to send commands, waypoints, etc., to robot)
 
 ## **Building additional packages**
 ```
-cd catkin_ws/src/kr_autonomous_flight
+cd ~/catkin_ws/src/kr_autonomous_flight
 vcs import < external_real_robot.yaml
 vcs pull
 cd ../..
@@ -32,12 +32,12 @@ catkin build
 
 
 ## **Important parameter files you should modify according to your purpose**:
-`catkin_ws/src/kr_autonomous_flight/autonomy_core/control/control_launch/config/tracker_params_mp.yaml`
+`~/catkin_ws/src/kr_autonomous_flight/autonomy_core/control/control_launch/config/tracker_params_mp.yaml`
 
-`catkin_ws/src/kr_autonomous_flight/autonomy_core/map_plan/map_plan_launch/config/mapper.yaml`
+`~/catkin_ws/src/kr_autonomous_flight/autonomy_core/map_plan/map_plan_launch/config/mapper.yaml`
 
-`catkin_ws/src/kr_autonomous_flight/autonomy_real/real_experiment_launch/launch/full_autonomy.launch` (refer to
-`catkin_ws/src/kr_autonomous_flight/autonomy_sim/gazebo_sim/gazebo_utils/launch/full_sim.launch` for explanation on related parameters)
+`~/catkin_ws/src/kr_autonomous_flight/autonomy_real/real_experiment_launch/launch/full_autonomy.launch` (refer to
+`~/catkin_ws/src/kr_autonomous_flight/autonomy_sim/gazebo_sim/gazebo_utils/launch/full_sim.launch` for explanation on related parameters)
 
 
 
