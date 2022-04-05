@@ -1,2 +1,2 @@
 Search `default_height` in the following file and change it to your desired height (should be within your map's Z boundaries):
-`catkin_ws/src/kr_autonomous_flight/autonomy_core/client/client_launch/rviz/client.rviz`
+`~/catkin_ws/src/kr_autonomous_flight/autonomy_core/client/client_launch/rviz/client.rviz`
