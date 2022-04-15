@@ -1,20 +1,23 @@
 
 Our position controller requires two parameters to be configured: 
- - Thrust/rpm and rpm/throttle parameters
- - PID Gains
+ - Thrust/RPM and RPM/Throttle coefficients
+ - PID gains
 
 ### Propeller coefficients
-You will need to update the following propeller parameters in SO3_command_to_mavros.launch ([here](https://github.com/KumarRobotics/kr_autonomous_flight/blob/master/autonomy_core/interface/px4_interface_launch/launch/SO3_command_to_mavros.launch)) 
+To obtain these coefficients, you will need to perform a thrust test with the propeller and motor combination you will be using on your platform. You can use a thrust stand such as the Tyto Robotics Series 1520 thrust stand, in which you can fit a 2nd order polynomial to the Thrust vs RPM data and a line to the RPM vs Throttle data. Note that the RPM is a function of the input voltage as well, and the voltage at which you perform your thrust test will have an effect on the flight characteristics as your battery voltage deviates from it. To compensate for this, you can make additional measurements at fixed throttle values while varying your input voltage, obtaining a scaling function for the RPM. In this case, to keep things simple you can simply run your thrust tests at the nominal voltage of your battery pack (3.7V/cell for LiPo batteries).
+
+Finally, you willneed to update the following propeller parameters in SO3_command_to_mavros.launch ([here](https://github.com/KumarRobotics/kr_autonomous_flight/blob/master/autonomy_core/interface/px4_interface_launch/launch/SO3_command_to_mavros.launch)) 
 
 (1) Thrust vs RPM parameters, according to the following equation:
-Thrust = a * RPM^2 + b * RPM + c (thrust is in Newton not grams-force)
+Thrust = a * RPM^2 + b * RPM + c (thrust is in Newtons not grams-force)
 ```
 <arg name="thrust_vs_rpm_coeff_a" default="8.401e-7"/>
 <arg name="thrust_vs_rpm_coeff_b" default="-1.400e-3"/>
 <arg name="thrust_vs_rpm_coeff_c" default="1.12"/>
 ```
 
-(2) RPM vs Throttle parameters
+(2) RPM vs Throttle parameters, according to the following equation:
+RPM = a * Throttle + b
 ```
 <arg name="rpm_vs_throttle_coeff_a" default="6000"/>
 <arg name="rpm_vs_throttle_coeff_b" default="0"/>
