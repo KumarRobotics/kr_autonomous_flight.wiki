@@ -1,7 +1,7 @@
 ### kr_autonomous_flight
 1. _Build and Install:_
-* [Building From Source](https://github.com/KumarRobotics/kr_autonomous_flight/wiki/Building-from-Source)
-* [Using Docker](https://github.com/KumarRobotics/kr_autonomous_flight/wiki/Using-Docker)
+* [Building from source](https://github.com/KumarRobotics/kr_autonomous_flight/wiki/Building-from-Source)
+* [Using docker](https://github.com/KumarRobotics/kr_autonomous_flight/wiki/Using-Docker)
 
 2. _Simulation Experiments:_
 * [Gazebo](https://github.com/KumarRobotics/kr_autonomous_flight/wiki/Gazebo-Simulation-Setup)
@@ -9,18 +9,18 @@
 
 3. _Real-world Experiments:_
 * [Hardware Requirements](https://github.com/KumarRobotics/kr_autonomous_flight/wiki/Hardware-Requirements)
-  * [Pixhawk + Companion Computer](https://github.com/KumarRobotics/kr_autonomous_flight/wiki/Pixhawk-with-Companion-Computer)
-  * [Stereo-IMU Calibration](https://github.com/KumarRobotics/kr_autonomous_flight/wiki/Calibration)
-  * [SO3 Control Gains and Parameters](https://github.com/KumarRobotics/kr_autonomous_flight/wiki/Position-controller-gains-and-parameters-(so3_control))
+  * [Pixhawk + companion computer](https://github.com/KumarRobotics/kr_autonomous_flight/wiki/Pixhawk-with-Companion-Computer)
+  * [Stereo-IMU calibration](https://github.com/KumarRobotics/kr_autonomous_flight/wiki/Calibration)
+  * [SO3 control gains and parameters](https://github.com/KumarRobotics/kr_autonomous_flight/wiki/Position-controller-gains-and-parameters-(so3_control))
   * [Networking](https://github.com/KumarRobotics/kr_autonomous_flight/wiki/WiFi-Network)
-  * [Ouster Network Setup](https://github.com/KumarRobotics/kr_autonomous_flight/wiki/Ouster-Setup)
+  * [Ouster network setup](https://github.com/KumarRobotics/kr_autonomous_flight/wiki/Ouster-Setup)
   * [Ouster PTP](https://github.com/KumarRobotics/kr_autonomous_flight/wiki/New-Robot:-Ouster-OS-1)
 * [Install and setup](https://github.com/KumarRobotics/kr_autonomous_flight/wiki/New-Robot:-Install-and-setup)
 * [Preflight check](https://github.com/KumarRobotics/kr_autonomous_flight/wiki/New-Robot:-Preflight-check)
 * [Launch experiment and gain tuning](https://github.com/KumarRobotics/kr_autonomous_flight/wiki/New-Robot:-Launch-experiment)
 
 4. _Supported features:_
-* [Running with (Semantic) SLAM](https://github.com/KumarRobotics/kr_autonomous_flight/wiki/Running-with-SLAM)
+* [Running with (semantic) SLAM for drift correction](https://github.com/KumarRobotics/kr_autonomous_flight/wiki/Running-with-SLAM)
 * [LIDAR-only autonomous flight](https://github.com/KumarRobotics/kr_autonomous_flight/wiki/LIDAR-only-autonomous-flight)
 * [Full coverage experiments](https://github.com/KumarRobotics/kr_autonomous_flight/wiki/Full-coverage-experiments)
 
