@@ -8,7 +8,7 @@
 * [Unity (currently only for internal use)](https://github.com/KumarRobotics/kr_autonomous_flight/wiki/Unity-Simulation-Setup-(only-for-internal-use))
 
 3. _Real-world Experiments:_
-* [Hardware Requirements](https://github.com/KumarRobotics/kr_autonomous_flight/wiki/Hardware-Requirements)
+* [Hardware requirements](https://github.com/KumarRobotics/kr_autonomous_flight/wiki/Hardware-Requirements)
   * [Pixhawk + companion computer](https://github.com/KumarRobotics/kr_autonomous_flight/wiki/Pixhawk-with-Companion-Computer)
   * [Stereo-IMU calibration](https://github.com/KumarRobotics/kr_autonomous_flight/wiki/Calibration)
   * [SO3 control gains and parameters](https://github.com/KumarRobotics/kr_autonomous_flight/wiki/Position-controller-gains-and-parameters-(so3_control))
@@ -20,7 +20,7 @@
 * [Launch experiment and gain tuning](https://github.com/KumarRobotics/kr_autonomous_flight/wiki/New-Robot:-Launch-experiment)
 
 4. _Supported features:_
-* [Running with (semantic) SLAM for drift correction](https://github.com/KumarRobotics/kr_autonomous_flight/wiki/Running-with-SLAM)
+* [Integrate (semantic) SLAM for drift correction](https://github.com/KumarRobotics/kr_autonomous_flight/wiki/Running-with-SLAM)
 * [LIDAR-only autonomous flight](https://github.com/KumarRobotics/kr_autonomous_flight/wiki/LIDAR-only-autonomous-flight)
 * [Full coverage experiments](https://github.com/KumarRobotics/kr_autonomous_flight/wiki/Full-coverage-experiments)
 
