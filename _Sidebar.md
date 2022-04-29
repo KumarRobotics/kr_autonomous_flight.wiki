@@ -10,6 +10,7 @@
 3. _Real-world Experiments:_
 * [Hardware requirements](https://github.com/KumarRobotics/kr_autonomous_flight/wiki/Hardware-Requirements)
   * [Pixhawk + companion computer](https://github.com/KumarRobotics/kr_autonomous_flight/wiki/Pixhawk-with-Companion-Computer)
+  * [Stereo-IMU setup](https://github.com/KumarRobotics/kr_autonomous_flight/wiki/Stereo-IMU-OVC3)
   * [Stereo-IMU calibration](https://github.com/KumarRobotics/kr_autonomous_flight/wiki/Calibration)
   * [SO3 control gains and parameters](https://github.com/KumarRobotics/kr_autonomous_flight/wiki/Position-controller-gains-and-parameters-(so3_control))
   * [Networking](https://github.com/KumarRobotics/kr_autonomous_flight/wiki/WiFi-Network)
