@@ -29,6 +29,9 @@ vcs import < external_real_robot.yaml
 vcs pull
 cd ../..
 ```
+
+Troubleshooting: For any `fmt` or `absl` related issues, (re)install `fmt` ([here](https://fmt.dev/latest/usage.html)) or `abseil-cpp` ([here](https://github.com/abseil/abseil-cpp/blob/master/CMake/README.md)) but **remember to use**: `cmake .. -DCMAKE_POSITION_INDEPENDENT_CODE=TRUE`
+
 3. Build your code again
 ```
 catkin config --cmake-args -DCMAKE_BUILD_TYPE=Release
