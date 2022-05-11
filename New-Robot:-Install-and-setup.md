@@ -30,7 +30,7 @@ vcs pull
 cd ../..
 ```
 
-Troubleshooting: For any `fmt` or `absl` related issues, (re)install `fmt` ([here](https://fmt.dev/latest/usage.html)) or `abseil-cpp` ([here](https://github.com/abseil/abseil-cpp/blob/master/CMake/README.md)) but **remember to use**: `cmake .. -DCMAKE_POSITION_INDEPENDENT_CODE=TRUE`. Good explanation on this can be found (here)[https://stackoverflow.com/questions/38296756/what-is-the-idiomatic-way-in-cmake-to-add-the-fpic-compiler-option] and (here)[https://cmake.org/cmake/help/latest/variable/CMAKE_POSITION_INDEPENDENT_CODE.html#cmake-position-independent-code].
+Troubleshooting: For any `fmt` or `absl` related issues, (re)install `fmt` ([here](https://fmt.dev/latest/usage.html)) or `abseil-cpp` ([here](https://github.com/abseil/abseil-cpp/blob/master/CMake/README.md)) but **remember to use**: `cmake .. -DCMAKE_POSITION_INDEPENDENT_CODE=TRUE`. Good explanation on this can be found [here](https://stackoverflow.com/questions/38296756/what-is-the-idiomatic-way-in-cmake-to-add-the-fpic-compiler-option) and [here](https://stackoverflow.com/questions/5311515/gcc-fpic-option).
 
 3. Build your code again
 ```
