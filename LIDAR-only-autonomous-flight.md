@@ -6,3 +6,4 @@ The LIDAR will be used for both odometry and mapping (obstacle avoidance). We ha
 
 https://github.com/KumarRobotics/kr_autonomous_flight/tree/feature/lidar-odom
 
+If packet jumps for exactly number of columns you specify in ouster_dedocer.launch, then go to http://YOUR_LIDAR_NETWORK_HOST_IP(e.g. 192.168.100.12)/config and change "UDP Profile Lidar" to LEGACY
