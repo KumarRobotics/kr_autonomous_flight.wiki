@@ -2,7 +2,7 @@ Docker provides an easy way to running the repo code.  We build our images using
 
 Please refer to that page to configure your Docker host. You can verify the proper behavior of NVidia Docker with
 ```
-sudo docker run --rm --gpus all nvidia/cuda:11.0-base nvidia-smi
+sudo docker run --rm --gpus all nvidia/cuda:11.7.0-base-ubuntu20.04 nvidia-smi
 ```
 
 ### Getting kr_autonomous_flight Images
