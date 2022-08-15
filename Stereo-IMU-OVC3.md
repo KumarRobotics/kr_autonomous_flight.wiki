@@ -76,3 +76,5 @@ sleep 5
 journalctl -u phc2sys -e | tail -n 1
 ```
 
+#### Time sync check
+Use a command like `watch -n .1 "date +'%s %N'"` in both the master and slave to verify that the clocks are synced. If your offset is ~30 seconds, you may have an issue with your leap seconds. See the `phc2sys` configuration for this.
