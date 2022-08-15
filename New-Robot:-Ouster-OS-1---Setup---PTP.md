@@ -34,7 +34,7 @@ The high level steps are:
 3. Start a daemon (phc2sys) to synchronize linux system time with the clock on the ethernet interface with an offset of 0.
 4. Configure the daemons to start on boot
 
-#### Setup steps
+#### Master - Setup steps
 Install the following on the Robot NUC:
 
     sudo apt install linuxptp ethtool
@@ -80,6 +80,8 @@ Change the `clockClass` to 128:
 
    ![](https://github.com/chenste/autonomy_stack/blob/master/wiki_content/images/ptp4l_clock_class.png)
 
+#### Ouster PTP Configuration
+
 Open Netcat, which opens a sort of terminal window, changing 192.168.100.12 to the static IPv4 you set for the OS-1:
 
     netcat 192.168.100.12 7501
@@ -90,7 +92,8 @@ Inside Netcat, run:
     reinitialize
     write_config_txt
 
-   ![](https://github.com/chenste/autonomy_stack/blob/master/wiki_content/images/netcat_terminal.png)
+
+#### Starting phc2sys to sync Master Clock
 
 On NUC (DON'T DO THIS ON XAVIER!)
 
@@ -98,7 +101,7 @@ On NUC (DON'T DO THIS ON XAVIER!)
 
 Then reboot and power cycle the Ouster.
 
-### Check if the PTP synchronization worked:
+#### Check if the PTP synchronization worked:
 
 Check the linux time on the NUC
 
