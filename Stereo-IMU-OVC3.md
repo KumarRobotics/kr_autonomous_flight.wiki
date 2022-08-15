@@ -13,3 +13,27 @@ The OVC3 expects an NTP server on the host side to synchronize its clock with th
    ```
    The `local stratum 8` is needed so the OVC accepts the time synchronization even if the NUC is not connected to the internet.
 3. Start the service `systemctl start chrony` and enable it to start automatically at boot `systemctl enable chrony`
+
+### PTP Setup
+
+If required, one may configure the OVC to use PTP clock for better synchronization with the host computer. For instance, one may timestamp gpio signals using the OVC. To do this, we should configure the PTP master, and configure the OVC as slave.
+
+### Master Configuration
+
+Follow the steps described in [Master - Setup Steps](https://github.com/KumarRobotics/kr_autonomous_flight/wiki/New-Robot:-Ouster-OS-1---Setup---PTP#master---setup-steps). **Important note: when configuring `phc2sys`, beware of the `-c 0` flag. You can replace it with the -w flag to consider leap seconds**.
+
+### Slave configuration
+
+Install the following packages in the OVC
+```
+sudo apt install linuxptp ethtool
+```
+
+Modify `/etc/linuxptp/ptp4l.conf` to force a slave:
+```
+slaveOnly               1
+```
+and add the OVC ethernet interface at the end:
+```
+[eth0]
+```
