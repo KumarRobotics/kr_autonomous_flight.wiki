@@ -18,11 +18,11 @@ The OVC3 expects an NTP server on the host side to synchronize its clock with th
 
 If required, one may configure the OVC to use PTP clock for better synchronization with the host computer. For instance, one may timestamp gpio signals using the OVC. To do this, we should configure the PTP master, and configure the OVC as slave.
 
-### Master Configuration
+#### Master Configuration
 
 Follow the steps described in [Master - Setup Steps](https://github.com/KumarRobotics/kr_autonomous_flight/wiki/New-Robot:-Ouster-OS-1---Setup---PTP#master---setup-steps). **Important note: when configuring `phc2sys`, beware of the `-c 0` flag. You can replace it with the -w flag to consider leap seconds**.
 
-### Slave configuration
+#### Slave configuration
 
 Install the following packages in the OVC
 ```
@@ -36,4 +36,27 @@ slaveOnly               1
 and add the OVC ethernet interface at the end:
 ```
 [eth0]
+```
+
+Create an /etc/systemd/system/ptp4l.service.d/override.conf:
+```
+sudo mkdir -p /etc/systemd/system/ptp4l.service.d
+sudo vim /etc/systemd/system/ptp4l.service.d/override.conf
+```
+Paste the following:
+```
+[Service]
+ExecStart=
+ExecStart=/usr/sbin/ptp4l -f /etc/linuxptp/ptp4l.conf
+```
+Create an `/etc/systemd/system/phc2sys.service.d/override.conf`
+```
+sudo mkdir -p /etc/systemd/system/phc2sys.service.d
+sudo vim /etc/systemd/system/phc2sys.service.d/override.con
+```
+Paste the following
+```
+[Service]
+ExecStart=
+ExecStart=/usr/sbin/phc2sys -s eth0 -w
 ```
