@@ -14,7 +14,7 @@
   * [Stereo-IMU calibration](https://github.com/KumarRobotics/kr_autonomous_flight/wiki/Calibration)
   * [SO3 control gains and parameters](https://github.com/KumarRobotics/kr_autonomous_flight/wiki/Position-controller-gains-and-parameters-(so3_control))
   * [Networking](https://github.com/KumarRobotics/kr_autonomous_flight/wiki/WiFi-Network)
-  * [Ouster OS 1 Setup + PTP](https://github.com/KumarRobotics/kr_autonomous_flight/wiki/New-Robot:-Ouster-OS-1)
+  * [Ouster OS 1 Setup + PTP](https://github.com/KumarRobotics/kr_autonomous_flight/wiki/New-Robot:-Ouster-OS-1---Setup---PTP)
 * [Install and setup](https://github.com/KumarRobotics/kr_autonomous_flight/wiki/New-Robot:-Install-and-setup)
 * [Preflight check](https://github.com/KumarRobotics/kr_autonomous_flight/wiki/New-Robot:-Preflight-check)
 * [Launch experiment and gain tuning](https://github.com/KumarRobotics/kr_autonomous_flight/wiki/New-Robot:-Launch-experiment)
