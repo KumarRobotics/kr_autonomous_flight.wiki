@@ -11,8 +11,6 @@ This page details:
 
 Follow the instructions described in [Issue: Setting static IP address #114](https://github.com/ouster-lidar/ouster_example/issues/114?fbclid=IwAR3mvPJ5fU5kE4nLtqVtiO1IOD29QcZyAGTA9WAK0fB2s4nCnDeztX28Hv):
 
-**TODO: Confirm this step when setting up a new OS-1**
-
 Connect to the OS-1 using DHCP and get the [DHCP_IP_ADDRESS]. 
 
 Choose the OS-1 Static IPv4 Address to set [STATIC_IP_ADDRESS], typically something like 192.168.100.12.
