@@ -60,3 +60,19 @@ Paste the following
 ExecStart=
 ExecStart=/usr/sbin/phc2sys -s eth0 -w
 ```
+
+Start `ptp4l` and check the accuracy. The `master offset` should be a small number of ns.
+```
+systemctl start ptp4l
+sleep 5
+journalctl -u ptp4l -e | tail -n 1
+```
+
+Start `phc2sys` and check the accuracy:
+
+```
+systemctl start phc2sys
+sleep 5
+journalctl -u phc2sys -e | tail -n 1
+```
+
