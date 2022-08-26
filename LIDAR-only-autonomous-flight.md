@@ -1,9 +1,9 @@
-Our code stack also supports LIDAR-only sensing mode (i.e. no camera is needed). 
+Our code stack also supports LIDAR-IMU sensing mode (i.e. no camera is needed). 
 
-This feature is still under development. It works but is not as robust / well tuned.
+We integrated [Faster-LIO](https://github.com/gaoxiang12/faster-lio) with our autonomy stack. It has been tested on our Falcon 4 quadrotor equipped with an [Ouster OS1-64 LIDAR](https://ouster.com/products/scanning-lidar/os1-sensor/).
 
-The LIDAR will be used for both odometry and mapping (obstacle avoidance). We have done some initial tests for autonomous flight with [LLOL: Low-Latency Odometry for Spinning Lidars](https://github.com/versatran01/llol), and check out to this commit: `6fafc5d872d99f34ca30de39b6885d2bb880797c`. Currently, we're using the `feature/lidar-odom` branch for developing this feature:
-
-https://github.com/KumarRobotics/kr_autonomous_flight/tree/feature/lidar-odom
-
-If packet jumps for exactly number of columns you specify in ouster_decoder.launch, then go to http://YOUR_LIDAR_NETWORK_HOST_IP(e.g. 192.168.100.12)/config and change "UDP Profile Lidar" to LEGACY
+You will need to use the [feature/integrate_lidar](https://github.com/KumarRobotics/kr_autonomous_flight/tree/feature/integrate_lidar) branch of this repository. Remember to import the Faster-LIO package into your workspace by: 
+```
+cd ~/catkin_ws/src/kr_autonomous_flight
+vcs import < external_lidar_odometry.yaml
+```
