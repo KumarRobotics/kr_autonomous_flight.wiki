@@ -7,3 +7,5 @@ You will need to use the [feature/integrate_lidar](https://github.com/KumarRobot
 cd ~/catkin_ws/src/kr_autonomous_flight
 vcs import < external_lidar_odometry.yaml
 ```
+
+Thank Jiuzhou Lei, Derek Cheng, and Ankit Prabhu for their contributions to this feature!
