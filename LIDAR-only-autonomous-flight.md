@@ -1,4 +1,4 @@
-Our code stack also supports LIDAR-IMU sensing mode (i.e. no camera is needed). 
+Our code stack also supports LIDAR-IMU sensing mode (i.e. no cameras needed). 
 
 We integrated [Faster-LIO](https://github.com/gaoxiang12/faster-lio) with our autonomy stack. It has been tested on our Falcon 4 quadrotor equipped with an [Ouster OS1-64 LIDAR](https://ouster.com/products/scanning-lidar/os1-sensor/).
 
