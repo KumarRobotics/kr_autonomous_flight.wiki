@@ -25,6 +25,7 @@ rm -rf ~/catkin_ws/src/kr_autonomous_flight/ouster_example
 
 ```
 cd ~/catkin_ws/src/kr_autonomous_flight
+rm -r ouster_example
 vcs import < external_real_robot.yaml
 vcs pull
 cd ../..
