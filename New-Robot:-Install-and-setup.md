@@ -7,7 +7,7 @@ On the ground station (a PC you use to send commands, waypoints, etc., to robot)
 
 
 # **Setup the robot:**
-## **Building and installing the autonomy stack**:
+## ** Step 1: Building and installing the autonomy stack**:
 
 [Build from source](https://github.com/KumarRobotics/kr_autonomous_flight/wiki/Building-from-Source)
 
@@ -15,7 +15,7 @@ On the ground station (a PC you use to send commands, waypoints, etc., to robot)
 
 
 
-## **Building additional packages**
+## ** Step 2: Building additional packages**
 Go to your workspace source code folder:
 ```
 cd ~/catkin_ws/src/kr_autonomous_flight
