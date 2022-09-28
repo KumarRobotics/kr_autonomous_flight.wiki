@@ -34,7 +34,11 @@ vcs pull
 cd ../..
 ```
 
-Troubleshooting: For any `fmt` or `absl` related issues, (re)install `fmt` ([here](https://fmt.dev/latest/usage.html)) or `abseil-cpp` ([here](https://github.com/abseil/abseil-cpp/blob/master/CMake/README.md)) but **remember to use**: `cmake .. -DCMAKE_POSITION_INDEPENDENT_CODE=TRUE`. Good explanation on this can be found [here](https://stackoverflow.com/questions/38296756/what-is-the-idiomatic-way-in-cmake-to-add-the-fpic-compiler-option) and [here](https://stackoverflow.com/questions/5311515/gcc-fpic-option).
+Troubleshooting: 
+
+1. If you run into `fmt` issues when building `ouster_decoder`, just comment out all the `fmt` related lines in the CMakeLists.txt of `ouster_decoder`.
+
+2. For any `fmt` or `absl` related issues, (re)install `fmt` ([here](https://fmt.dev/latest/usage.html)) or `abseil-cpp` ([here](https://github.com/abseil/abseil-cpp/blob/master/CMake/README.md)) but **remember to use**: `cmake .. -DCMAKE_POSITION_INDEPENDENT_CODE=TRUE`. Good explanation on this can be found [here](https://stackoverflow.com/questions/38296756/what-is-the-idiomatic-way-in-cmake-to-add-the-fpic-compiler-option) and [here](https://stackoverflow.com/questions/5311515/gcc-fpic-option).
 
 3. Build your code again
 ```
