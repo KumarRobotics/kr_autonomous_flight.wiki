@@ -24,7 +24,7 @@ cd ~/catkin_ws/src/kr_autonomous_flight
 Remove the existing ouster_example that is cloned by external_all.yaml:
 
 ```
-rm -rf ~/catkin_ws/src/kr_autonomous_flight/ouster_example
+rm -r ouster_example
 ```
 
 Import all extra dependencies:
