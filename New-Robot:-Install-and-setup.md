@@ -16,6 +16,10 @@ On the ground station (a PC you use to send commands, waypoints, etc., to robot)
 
 
 ## **Building additional packages**
+Go to your workspace source code folder:
+```
+cd ~/catkin_ws/src/kr_autonomous_flight
+```
 
 Remove the existing ouster_example that is cloned by external_all.yaml:
 
@@ -23,8 +27,8 @@ Remove the existing ouster_example that is cloned by external_all.yaml:
 rm -rf ~/catkin_ws/src/kr_autonomous_flight/ouster_example
 ```
 
+Import all extra dependencies:
 ```
-cd ~/catkin_ws/src/kr_autonomous_flight
 vcs import < external_real_robot.yaml
 vcs pull
 cd ../..
