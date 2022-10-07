@@ -80,6 +80,10 @@ Change the `clockClass` to 128:
 
    ![](https://github.com/chenste/autonomy_stack/blob/master/wiki_content/images/ptp4l_clock_class.png)
 
+```
+ sudo systemctl daemon-reload
+ sudo systemctl enable –now ptp4l.service
+```
 #### Ouster PTP Configuration
 
 Open Netcat, which opens a sort of terminal window, changing 192.168.100.12 to the static IPv4 you set for the OS-1:
