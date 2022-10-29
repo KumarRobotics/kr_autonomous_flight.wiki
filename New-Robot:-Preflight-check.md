@@ -5,8 +5,8 @@ Credit: Steven Chen, Guilherme Nardari, Vaibhav Arcot
 These are lessons learned from crashes
 
 ### Golden rules
-1. Everyone should **always stay behind** and keep a safe distance (>=3m) from the safety pilot, to leave space for emergency take-over and avoid collision with the safety pilot.
-2. No one except for the safety pilot should be directly under the UAV.
+1. Everyone should **always stay behind** and keep a safe distance (>3m) from the safety pilot, to leave space for emergency take-over and avoid collision with the safety pilot.
+2. No person / car except for the safety pilot should be directly below the UAV.
 
 ### Roles
 1. (**Safety Pilot**) Familiarize yourself with how to take over, land, and disarm the drone.
