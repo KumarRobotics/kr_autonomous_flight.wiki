@@ -11,19 +11,26 @@ This page details:
 
 Follow the instructions described in [Issue: Setting static IP address #114](https://github.com/ouster-lidar/ouster_example/issues/114?fbclid=IwAR3mvPJ5fU5kE4nLtqVtiO1IOD29QcZyAGTA9WAK0fB2s4nCnDeztX28Hv):
 
-Connect to the OS-1 using DHCP and get the [DHCP_IP_ADDRESS]. 
+Take note of the Serial Number of the lidar you are configuring by looking on the top sticker of the unit. There should be a 12 digit number. This hostname of this unit is `os-xxxxxxxxxxxx.local` where the x's are the 12 digit number. This hostname will be referred to as [sensor_hostname]
 
-Choose the OS-1 Static IPv4 Address to set [STATIC_IP_ADDRESS], typically something like 192.168.100.12.
+Connect the OS-1 to the Motherboard on the Scarab through ethernet. Run `ip a` to see if there is a connection through the ethernet interface (typically `enp0s31f6`) on the Scarabs. 
+
+If there is no IP address for your ethernet device, through NetworkManager, simply change the IPV4 connection to "Link-Local Only" and run `sudo systemctl restart NetworkManager.service` and then run `ip a`. If you notice the address is still missing from this command, perform a reboot to the system. 
+
+After seeing an address is assigned to the ethernet device, simply `ping -4 -c3 [sensor_hostname]`
+
+There should be a response with an IP address. This is the IP address of the Ouster unit and will be referred to as [DHCP_LL_IP_ADDRESS] throughout the remainder of this guide.
+
+Choose the OS-1 Static IPv4 Address to set [STATIC_IP_ADDRESS], 192.168.100.12 should be used for this, as to keep consistency throughout the platforms.
 
 Set the Static IP:
 
-`echo '"[STATIC_IP_ADDRESS]/24"' | http -v PUT http://[DHCP_IP_ADDRESS]/api/v1/system/network/ipv4/override`
+`echo '"[STATIC_IP_ADDRESS]/24"' | http -v PUT http://[DHCP_LL_IP_ADDRESS]/api/v1/system/network/ipv4/override`
 
 ### Set up Network Connection
+Now that the Ouster Static IP Address is set, one must configure the host machine to be able to reach that address. This is done by using NetworkManager to set a Static IP of `192.168.100.X` where X is NOT 12. From there, run `sudo systemctl restart NetworkManager.service` and then run `ip a`. If you notice the address of your ethernet device is not `192.168.100.X` , perform a reboot to the system. 
 
-This step is analogous to the [Setup connections 1 and 3](https://github.com/chenste/autonomy_stack/wiki/New-Robot:-PicoStation##setup-connections-1-and-3) in the New Robot: PicoStation page. 
-
-The Ouster IPv4 address is the static IP specified in the above section [Set up Static IP](#set-up-static-ip). Notice the OS-1 is usually on a different subnet than the Picostation.
+From there, `ping 192.168.100.12` to confirm you have a proper connection to the Static IP that was set on the Ouster.
 
 ### Set up PTP
 
@@ -82,7 +89,7 @@ Change the `clockClass` to 128:
 
 ```
  sudo systemctl daemon-reload
- sudo systemctl enable –now ptp4l.service
+ sudo systemctl enable --now ptp4l.service
 ```
 #### Ouster PTP Configuration
 
