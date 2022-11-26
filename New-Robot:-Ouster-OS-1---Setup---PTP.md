@@ -13,7 +13,7 @@ Follow the instructions described in [Issue: Setting static IP address #114](htt
 
 Take note of the Serial Number of the lidar you are configuring by looking on the top sticker of the unit. There should be a 12 digit number. This hostname of this unit is `os-xxxxxxxxxxxx.local` where the x's are the 12 digit number. This hostname will be referred to as [sensor_hostname]
 
-Connect the OS-1 to the Motherboard on the Scarab through ethernet. Run `ip a` to see if there is a connection through the ethernet interface (typically `enp0s31f6`) on the Scarabs. 
+Connect the OS-1 to the Motherboard on the robot through ethernet. Run `ip a` to see if there is a connection through the ethernet interface (typically `enp0s31f6`) on the robots. 
 
 If there is no IP address for your ethernet device, through NetworkManager, simply change the IPV4 connection to "Link-Local Only" and run `sudo systemctl restart NetworkManager.service` and then run `ip a`. If you notice the address is still missing from this command, perform a reboot to the system. 
 
@@ -57,7 +57,7 @@ Install the following on the Robot NUC:
 
    In this example, interface was eno1:
 
-   ![](https://github.com/chenste/autonomy_stack/blob/master/wiki_content/images/ptp4l_add_interface.png)
+   ![](https://github.com/KumarRobotics/kr_autonomous_flight/blob/master/wiki_content/images/ptp4l_add_interface.png)
 
 Create an `/etc/systemd/system/ptp4l.service.d/override.conf`:
 
