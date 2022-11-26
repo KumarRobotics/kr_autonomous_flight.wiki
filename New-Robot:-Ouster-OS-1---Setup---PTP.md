@@ -55,10 +55,6 @@ Install the following on the Robot NUC:
 
     `[interface]`
 
-   In this example, interface was eno1:
-
-   ![](https://github.com/KumarRobotics/kr_autonomous_flight/blob/master/wiki_content/images/ptp4l_add_interface.png)
-
 Create an `/etc/systemd/system/ptp4l.service.d/override.conf`:
 
     sudo mkdir -p /etc/systemd/system/ptp4l.service.d
