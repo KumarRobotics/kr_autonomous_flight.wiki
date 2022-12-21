@@ -89,11 +89,11 @@ Change the `clockClass` to 128:
 ```
 #### Ouster PTP Configuration
 
-Open Netcat, which opens a sort of terminal window, changing 192.168.100.12 to the static IPv4 you set for the OS-1:
+Open Netcat,changing 192.168.100.12 to the static IPv4 you set for the OS-1:
 
     netcat 192.168.100.12 7501
 
-Inside Netcat, run:
+After this, nothing will be displayed, directly continue to run:
 
     set_config_param timestamp_mode TIME_FROM_PTP_1588
     reinitialize
