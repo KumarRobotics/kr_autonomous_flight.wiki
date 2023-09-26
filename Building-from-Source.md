@@ -3,10 +3,10 @@ The code has been tested with the following setup: [ROS Noetic](http://wiki.ros.
 
 Additionally, you will need to install the following dependencies (if you're not using ROS Noetic, change noetic to your ROS version):
 ```
-sudo apt install  python3-catkin-tools python3-rosdep python3-rosinstall python3-vcstool ros-noetic-tf2-sensor-msgs ros-noetic-twist-mux \
-   ros-noetic-vision-msgs python3-yaml python3-pycryptodome python3-gnupg libsuitesparse-dev libv4l-dev libceres-dev \
-   ros-noetic-random-numbers ros-noetic-mavros-msgs libsdl-dev libsdl-image1.2-dev ros-noetic-gazebo-ros  \
-   ros-noetic-image-geometry ros-noetic-depth-image-proc ros-noetic-tf2-geometry-msgs
+sudo apt install  python3-catkin-tools python3-rosdep python3-rosinstall python3-vcstool ros-noetic-tf2-sensor-msgs \
+   ros-noetic-twist-mux ros-noetic-vision-msgs python3-yaml python3-pycryptodome python3-gnupg libsuitesparse-dev \
+   libv4l-dev libceres-dev ros-noetic-random-numbers ros-noetic-mavros-msgs libsdl-dev libsdl-image1.2-dev \
+   ros-noetic-gazebo-ros  ros-noetic-image-geometry ros-noetic-depth-image-proc ros-noetic-tf2-geometry-msgs
 ```
 
 ### Cloning the repo
