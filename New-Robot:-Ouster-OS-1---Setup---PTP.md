@@ -7,7 +7,7 @@ This page details:
 3. [Set up PTP](#set-up-ptp) to synchronize OS-1 clock with NUC clock.
 4. [Change the lidar mode](#change-lidar-mode) (2048x10). 
 
-### Set up Static IP
+## Set up Static IP
 
 Follow the instructions described in [Issue: Setting static IP address #114](https://github.com/ouster-lidar/ouster_example/issues/114?fbclid=IwAR3mvPJ5fU5kE4nLtqVtiO1IOD29QcZyAGTA9WAK0fB2s4nCnDeztX28Hv):
 
@@ -27,12 +27,12 @@ Set the Static IP:
 
 `echo '"[STATIC_IP_ADDRESS]/24"' | http -v PUT http://[DHCP_LL_IP_ADDRESS]/api/v1/system/network/ipv4/override`
 
-### Set up Network Connection
-Now that the Ouster Static IP Address is set, one must configure the host machine to be able to reach that address. This is done by using NetworkManager to set a Static IP of `192.168.100.X` where X is NOT 12. From there, run `sudo systemctl restart NetworkManager.service` and then run `ip a`. If you notice the address of your ethernet device is not `192.168.100.X` , perform a reboot to the system. 
+## Set up Network Connection
+Now that the Ouster Static IP Address is set, one must configure the host machine to be able to reach that address. This is done by using NetworkManager to set a Static IP of `192.168.100.1`. From there, run `sudo systemctl restart NetworkManager.service` and then run `ip a`. If you notice the address of your ethernet device is not `192.168.100.1` , perform a reboot to the system. 
 
 From there, `ping 192.168.100.12` to confirm you have a proper connection to the Static IP that was set on the Ouster.
 
-### Set up PTP
+## Set up PTP
 
 The high level steps are:
 
@@ -41,51 +41,70 @@ The high level steps are:
 3. Start a daemon (phc2sys) to synchronize linux system time with the clock on the ethernet interface with an offset of 0.
 4. Configure the daemons to start on boot
 
-#### Master - Setup steps
+### Master - Setup steps
+
+**IMPORTANT**: these steps have been tested with Ubuntu 22. Lower versions of Ubuntu may have a different configuration, particularly because the services are not interface dependent.
+
+#### Software install
 Install the following on the Robot NUC:
 
     sudo apt install linuxptp ethtool
 
-(**Optional**) If the OS-1 is on a network interface other than eth0. Note that the `l` in `ptp4l.conf` is an "el", not a "one": 
 
-1. 
-    `sudo vim /etc/linuxptp/ptp4l.conf`
 
-2. Append to the end (brackets included), replacing interface with eth0, eth1, etc.
+#### Cleanup old overrides
+It is a good idea to clear old override files. These files could be dangling from older versions of Ubuntu if the system was reinstalled. To do this:
+```
+systemctl disable phc2sys.service
+systemctl disable ptp4l.service
+cd /etc/systemd/system
+rm -rf phc2sys*
+rm -rf ptp4l*
+```
 
-    `[interface]`
+#### Create phc2sys override
+We need to override this file as the default configuration is not adequate. Replace `interface` with your interface name (enp5s0, enp6s0).
+```
+systemctl edit --full phc2sys@interface.service
+```
 
-Create an `/etc/systemd/system/ptp4l.service.d/override.conf`:
+Change the lines
+```
+Requires=ptp4l.service
+After=ptp4l.service
+```
 
-    sudo mkdir -p /etc/systemd/system/ptp4l.service.d
-    sudo vim /etc/systemd/system/ptp4l.service.d/override.conf
+To
+```
+Requires=ptp4l@.service
+After=ptp4l@.service
+```
+And change the last line `ExecStart` to (replace `interface`)
 
-Paste the following:
+```
+ExecStart=
+ExecStart=/usr/sbin/phc2sys -s CLOCK_REALTIME -c interface -O 0
+```
+#### Configure ptp4l
 
-    [Service]
-    ExecStart=
-    ExecStart=/usr/sbin/ptp4l -f /etc/linuxptp/ptp4l.conf
-
-Create an `/etc/systemd/system/phc2sys.service.d/override.conf`
-
-    sudo mkdir -p /etc/systemd/system/phc2sys.service.d
-    sudo vim /etc/systemd/system/phc2sys.service.d/override.conf
-
-Paste the following, replace eth0 with the relevant interface name:
-
-    [Service]
-    ExecStart=
-    ExecStart=/usr/sbin/phc2sys -s CLOCK_REALTIME -c eth0 -O 0
+Note that the `l` in `ptp4l.conf` is an "el", not a "one".
 
 Change the `clockClass` to 128:
 
     sudo vim /etc/linuxptp/ptp4l.conf
 
-   ![](https://github.com/chenste/autonomy_stack/blob/master/wiki_content/images/ptp4l_clock_class.png)
+(**Optional**) If the OS-1 is on a network interface other than eth0, Append to the end (brackets included), replacing interface with enp5s0, enp6s0, etc.
+```
+[interface]
+```
 
+
+#### Starting all the services
+Replace `interface` with your interface name (enp5s0, enp6s0).
 ```
  sudo systemctl daemon-reload
- sudo systemctl enable --now ptp4l.service
+ sudo systemctl enable --now ptp4l@interface.service
+ sudo systemctl enable --now phc2sys@interface.service
 ```
 #### Ouster PTP Configuration
 
@@ -102,7 +121,7 @@ After this, nothing will be displayed, directly continue to run:
 
 #### Starting phc2sys to sync Master Clock
 
-On NUC (DON'T DO THIS ON XAVIER!)
+**Important**:Don't do this on Xavier.
 
     sudo systemctl enable phc2sys
 
