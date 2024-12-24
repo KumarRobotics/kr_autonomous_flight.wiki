@@ -23,9 +23,15 @@ These are lessons learned from crashes
 
 ### Flight Commands
 **Check that everyone is ready** Follow these commands every time before an automated flight (inspired by rock climbing). The purpose is to ensure everyone involved in the drone flight is ready
-1. **Computer Pilot**: Autonomy Ready! (Computer Pilot disarms, drone in autonomy mode, RC controller has no effect)
-2. **Safety Pilot**: Safety Ready! (Safety Pilot checks switches on RC for easy takeover in case of crash)
-3. **Computer Pilot**: Flying! 
-4. **Safety Pilot**: Fly Away!
+1. Safety Pilot: get familiar with manually piloting the UAV in stabilized mode (attitude control mode). Make sure you know what throttle is needed for hovering the UAV (we will refer to this as Hover Throttle in the following instructions)
+2. Computer Operator: Check odometry and map are both available, turn off map visualization to avoid communication drop. Talk to safety pilot: Autonomy Ready! 
+3. Safety Pilot: Disable kill switch, flip the mode into autonomous. Talk to the computer operator: Motors On! 
+4. Computer Operator: click motors on. Talk to safety pilot: Motors On Confirmed!
+5. Safety Pilot: Now propellers should start spinning slowly, if yes, flip the arm switch to arm, push the throttle to the Hover Throttle position to prepare for taking over (propellers should be spinning at the same speed). Talk to computer opeator: Take off! 
+6. Computer Operator: Click takeoff. Talk to the safety pilot: takeoff confirmed!
+7. Computer Operator: wait for takeoff to complete. After that, click / load waypoints, Publish Waypoints, and click Execute Mission. Talk to the pilot: Executing Mission! 
+8. Computer Operator: if the mission is done, click Land Here.
+9. Safety Pilot: watch the UAV closely and be prepared to take over. If anything does not work as described, switch back to manual mode, land the UAV, and enable the kill switch to debug. 
+
 
 
