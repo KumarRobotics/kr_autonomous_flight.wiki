@@ -63,7 +63,7 @@ rm -rf ptp4l*
 ```
 
 #### Build an older version of ptp4l (only Ubuntu 24.04)
-The version of ptp4l that comes with Ubuntu 24.04 does not work properly with the firmware of the Ouster. We need to downgrade `ptp4l` to a version that works with the firmware
+The version of ptp4l that comes with Ubuntu 24.04 [does not work properly](https://community.ouster.com/t/ptp-stuck-in-uncalibrated/99) with the firmware of the Ouster. We need to downgrade `ptp4l` to a version that works with the firmware
 
 ```
 git clone https://github.com/richardcochran/linuxptp.git
