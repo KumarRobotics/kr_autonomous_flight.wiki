@@ -62,6 +62,23 @@ rm -rf phc2sys*
 rm -rf ptp4l*
 ```
 
+#### Build an older version of ptp4l (only Ubuntu 24.04)
+The version of ptp4l that comes with Ubuntu 24.04 does not work properly with the firmware of the Ouster. We need to downgrade `ptp4l` to a version that works with the firmware
+
+```
+git clone https://github.com/richardcochran/linuxptp.git
+git checkout v3.1.1
+make
+```
+
+Then edit the `ptp4l` systemd service
+```
+systemctl edit ptp4l@interface.service
+```
+
+Change the location of the `ptp4l` binary to the new location.
+
+
 #### Create phc2sys override
 We need to override this file as the default configuration is not adequate. Replace `interface` with your interface name (enp5s0, enp6s0).
 ```
